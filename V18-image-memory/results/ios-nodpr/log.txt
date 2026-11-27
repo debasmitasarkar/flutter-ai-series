@@ -1,0 +1,5 @@
+V18MEM nodpr first-screen t=7937ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=115.0MB maxRss=117.6MB footprint=169.4MB shown=24
+V18FRAMES nodpr scroll-down frames=180 rasterOver16ms=0 worstRasterMs=1.5 worstBuildMs=5.1
+V18MEM nodpr bottom t=17957ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.1MB maxRss=117.6MB footprint=112.5MB shown=24
+V18FRAMES nodpr scroll-up frames=180 rasterOver16ms=0 worstRasterMs=1.9 worstBuildMs=0.7
+V18MEM nodpr top-again t=27974ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.6MB maxRss=117.6MB footprint=113.5MB shown=24

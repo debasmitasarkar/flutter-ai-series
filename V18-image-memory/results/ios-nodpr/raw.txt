@@ -1,0 +1,66 @@
+V18SHOWN nodpr photo_0 t=0ms
+V18SHOWN nodpr photo_1 t=1ms
+V18SHOWN nodpr photo_2 t=1ms
+V18SHOWN nodpr photo_6 t=16ms
+V18SHOWN nodpr photo_3 t=32ms
+V18SHOWN nodpr photo_4 t=33ms
+V18SHOWN nodpr photo_8 t=49ms
+V18SHOWN nodpr photo_7 t=66ms
+V18SHOWN nodpr photo_12 t=99ms
+V18SHOWN nodpr photo_9 t=99ms
+V18SHOWN nodpr photo_5 t=100ms
+V18SHOWN nodpr photo_13 t=132ms
+V18SHOWN nodpr photo_10 t=149ms
+V18SHOWN nodpr photo_14 t=150ms
+V18SHOWN nodpr photo_11 t=150ms
+V18SHOWN nodpr photo_18 t=166ms
+V18SHOWN nodpr photo_15 t=182ms
+V18SHOWN nodpr photo_19 t=183ms
+V18SHOWN nodpr photo_16 t=199ms
+V18SHOWN nodpr photo_20 t=216ms
+V18SHOWN nodpr photo_17 t=216ms
+V18SHOWN nodpr photo_21 t=233ms
+V18SHOWN nodpr photo_22 t=249ms
+V18SHOWN nodpr photo_23 t=266ms
+V18MEM nodpr tick t=937ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=115.1MB maxRss=117.6MB footprint=176.7MB shown=24
+V18MEM nodpr tick t=1936ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=115.2MB maxRss=117.6MB footprint=172.7MB shown=24
+V18MEM nodpr tick t=2937ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=115.2MB maxRss=117.6MB footprint=169.7MB shown=24
+V18MEM nodpr tick t=3937ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=115.2MB maxRss=117.6MB footprint=169.7MB shown=24
+V18MEM nodpr tick t=4936ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=115.2MB maxRss=117.6MB footprint=169.7MB shown=24
+V18MEM nodpr tick t=5937ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=115.0MB maxRss=117.6MB footprint=169.5MB shown=24
+V18MEM nodpr tick t=6937ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=115.0MB maxRss=117.6MB footprint=169.4MB shown=24
+V18MEM nodpr first-screen t=7937ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=115.0MB maxRss=117.6MB footprint=169.4MB shown=24
+V18MEM nodpr tick t=7939ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=115.0MB maxRss=117.6MB footprint=169.4MB shown=24
+V18MEM nodpr tick t=8936ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=114.7MB maxRss=117.6MB footprint=175.3MB shown=24
+V18MEM nodpr tick t=9936ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=114.6MB maxRss=117.6MB footprint=175.2MB shown=24
+V18MEM nodpr tick t=10937ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=102.3MB maxRss=117.6MB footprint=159.1MB shown=24
+V18MEM nodpr tick t=11936ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=85.7MB maxRss=117.6MB footprint=136.6MB shown=24
+V18FRAMES nodpr scroll-down frames=180 rasterOver16ms=0 worstRasterMs=1.5 worstBuildMs=5.1
+V18MEM nodpr tick t=12936ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.1MB maxRss=117.6MB footprint=118.8MB shown=24
+V18MEM nodpr tick t=13937ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.1MB maxRss=117.6MB footprint=112.5MB shown=24
+V18MEM nodpr tick t=14936ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.1MB maxRss=117.6MB footprint=112.5MB shown=24
+V18MEM nodpr tick t=15937ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.1MB maxRss=117.6MB footprint=112.5MB shown=24
+V18MEM nodpr tick t=16937ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.1MB maxRss=117.6MB footprint=112.5MB shown=24
+V18MEM nodpr tick t=17936ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.1MB maxRss=117.6MB footprint=112.5MB shown=24
+V18MEM nodpr bottom t=17957ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.1MB maxRss=117.6MB footprint=112.5MB shown=24
+V18MEM nodpr tick t=18936ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.9MB maxRss=117.6MB footprint=119.7MB shown=24
+V18MEM nodpr tick t=19936ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.3MB maxRss=117.6MB footprint=119.0MB shown=24
+V18MEM nodpr tick t=20937ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=69.2MB maxRss=117.6MB footprint=119.9MB shown=24
+V18MEM nodpr tick t=21936ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.5MB maxRss=117.6MB footprint=119.2MB shown=24
+V18FRAMES nodpr scroll-up frames=180 rasterOver16ms=0 worstRasterMs=1.9 worstBuildMs=0.7
+V18MEM nodpr tick t=22936ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.6MB maxRss=117.6MB footprint=119.4MB shown=24
+V18MEM nodpr tick t=23937ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.6MB maxRss=117.6MB footprint=115.4MB shown=24
+V18MEM nodpr tick t=24936ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.6MB maxRss=117.6MB footprint=113.5MB shown=24
+V18MEM nodpr tick t=25937ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.6MB maxRss=117.6MB footprint=113.5MB shown=24
+V18MEM nodpr tick t=26937ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.6MB maxRss=117.6MB footprint=113.5MB shown=24
+V18MEM nodpr tick t=27936ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.6MB maxRss=117.6MB footprint=113.5MB shown=24
+V18MEM nodpr top-again t=27974ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.6MB maxRss=117.6MB footprint=113.5MB shown=24
+V18DONE
+V18MEM nodpr tick t=28936ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.7MB maxRss=117.6MB footprint=113.5MB shown=24
+V18MEM nodpr tick t=29937ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.7MB maxRss=117.6MB footprint=113.5MB shown=24
+V18MEM nodpr tick t=30937ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.7MB maxRss=117.6MB footprint=113.5MB shown=24
+V18MEM nodpr tick t=31936ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.7MB maxRss=117.6MB footprint=113.5MB shown=24
+V18MEM nodpr tick t=32937ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.7MB maxRss=117.6MB footprint=113.5MB shown=24
+V18MEM nodpr tick t=33937ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.7MB maxRss=117.6MB footprint=113.5MB shown=24
+V18MEM nodpr tick t=34936ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.3MB maxRss=117.6MB footprint=113.2MB shown=24
+V18MEM nodpr tick t=35937ms cacheBytes=1.4MB cacheImages=24 liveImages=24 rss=68.4MB maxRss=117.6MB footprint=112.8MB shown=24

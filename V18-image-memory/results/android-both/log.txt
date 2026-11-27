@@ -1,0 +1,6 @@
+V18MEM both first-screen t=7794ms cacheBytes=57.6MB cacheImages=25 liveImages=24 rss=213.7MB maxRss=245.9MB footprint=-0.0MB shown=24
+V18FRAMES both scroll-down frames=132 rasterOver16ms=105 worstRasterMs=49.1 worstBuildMs=6.3
+V18MEM both bottom t=17817ms cacheBytes=57.6MB cacheImages=25 liveImages=24 rss=153.4MB maxRss=245.9MB footprint=-0.0MB shown=24
+V18FRAMES both scroll-up frames=129 rasterOver16ms=100 worstRasterMs=49.9 worstBuildMs=3.3
+V18MEM both top-again t=27866ms cacheBytes=57.6MB cacheImages=25 liveImages=24 rss=153.5MB maxRss=245.9MB footprint=-0.0MB shown=24
+V18DONE
