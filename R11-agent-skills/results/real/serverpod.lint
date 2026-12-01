@@ -1,0 +1,43 @@
+Evaluating directory: ~/r11lab/real/serverpod/skills
+--- Validating skill: serverpod-auth ---
+    Skill is valid.
+--- Validating skill: serverpod-caching ---
+    Skill is valid.
+--- Validating skill: serverpod-configuration ---
+    Skill is valid.
+--- Validating skill: serverpod-database ---
+    Skill is valid.
+--- Validating skill: serverpod-deployment ---
+    Skill is valid.
+--- Validating skill: serverpod-endpoints ---
+    Skill is valid.
+--- Validating skill: serverpod-file-uploads ---
+    Skill is valid.
+--- Validating skill: serverpod-flutter-frontend ---
+    Skill is valid.
+--- Validating skill: serverpod-health-checks ---
+    Skill is valid.
+--- Validating skill: serverpod-logging ---
+    Skill is valid.
+--- Validating skill: serverpod-migrations ---
+    Skill is valid.
+--- Validating skill: serverpod-models ---
+    Skill is valid.
+--- Validating skill: serverpod-modules ---
+    Skill is valid.
+--- Validating skill: serverpod-overview ---
+    Skill is valid.
+--- Validating skill: serverpod-scheduling ---
+    Skill is valid.
+--- Validating skill: serverpod-server-events ---
+    Skill is valid.
+--- Validating skill: serverpod-sessions ---
+    Skill is valid.
+--- Validating skill: serverpod-streams ---
+    Skill is valid.
+--- Validating skill: serverpod-testing ---
+    Skill is valid.
+--- Validating skill: serverpod-upgrading ---
+    Skill is valid.
+--- Validating skill: serverpod-webserver ---
+    Skill is valid.

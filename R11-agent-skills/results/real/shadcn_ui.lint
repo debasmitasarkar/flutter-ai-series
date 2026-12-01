@@ -1,0 +1,5 @@
+Evaluating directory: ~/r11lab/real/shadcn_ui/skills
+--- Validating skill: shadcn-ui-flutter ---
+    Skill is invalid:
+    - Linked file does not exist: ../components/table (resolved to ~/r11lab/real/shadcn_ui/skills/components/table).
+    - Linked file does not exist: ../components/avatar (resolved to ~/r11lab/real/shadcn_ui/skills/components/avatar).

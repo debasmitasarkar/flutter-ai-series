@@ -30,6 +30,7 @@ I'm a Google Developer Expert for Flutter and Dart.
 | I Turned On Flutter 3.50's --no-deprecated-js-interop. The Build Passed. The App Spoke English to a German. | [R08-js-interop-audit](R08-js-interop-audit) | https://medium.com/p/9123cc454b60 |
 | Flutter Packages vs Dart's New Upgrade Tool | [R14-dart-migrate](R14-dart-migrate) (run script + logs) | https://medium.com/p/a101fc2eda69 |
 | The Two Gradle Lines AGP 10 Will Delete | [R13-built-in-kotlin](R13-built-in-kotlin) (scripts, old + fixed plugin, logs) | https://medium.com/p/524219ab1a5f |
+| Your Dart Package Can Now Teach AI Agents | [R11-agent-skills](R11-agent-skills) (package, skills, survey, logs) | https://medium.com/p/acb7cf595314 |
 
 ## How the folders work
 

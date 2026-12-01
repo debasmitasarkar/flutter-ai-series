@@ -1,0 +1,4 @@
+Evaluating directory: ~/r11lab/tiny_retry/skills/tiny-retry-usage
+--- Validating skill: tiny-retry-usage ---
+    Skill is invalid:
+    - skills/tiny-retry-usage/references/status-codes.md, linked from skills/tiny-retry-usage/SKILL.md, is not in the package pub publishes. Run `dart pub publish --dry-run` to list the files pub publishes, and check .pubignore and .gitignore.

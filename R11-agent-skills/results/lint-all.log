@@ -1,0 +1,12 @@
+Evaluating directory: ~/r11lab/tiny_retry/skills
+--- Validating skill: retry-backoff ---
+    Skill is invalid:
+    - Skill "retry-backoff" does not follow the Dart package published skill naming convention for package "tiny_retry". Published skills must start with "tiny-retry-". Suggested name: "tiny-retry-retry-backoff".
+Fix by re-running your validation command with `--fix`.
+(see https://pub.dev/packages/skills#naming-convention)
+--- Validating skill: tiny-retry-usage ---
+    Skill is valid.
+--- Validating skill: tiny_retry-testing ---
+    Skill is invalid:
+    - Frontmatter `name` "tiny-retry-tests" does not match the parent directory name "tiny_retry-testing". Fix by either setting `name: tiny_retry-testing` in SKILL.md or renaming the directory from "tiny_retry-testing" to "tiny-retry-tests". (see https://agentskills.io/specification#name-field)
+    - Missing required field: description (see https://agentskills.io/specification#frontmatter)

@@ -1,0 +1,6 @@
+Skipping skill "retry-backoff" in tiny_retry -- name must start with "tiny_retry-" or "tiny-retry-"
+  [claude] Installed get-it-expert
+  [claude] Installed sqflite-common-api
+  [claude] Installed tiny_retry-testing
+  [claude] Installed tiny-retry-usage
+Installed 4 skill(s) for claude at .claude/skills.

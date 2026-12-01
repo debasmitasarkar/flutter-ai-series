@@ -1,0 +1,11 @@
+Evaluating directory: ~/r11lab/real/jaspr/skills
+--- Validating skill: jaspr-convert-html ---
+    Skill is valid.
+--- Validating skill: jaspr-fundamentals ---
+    Skill is valid.
+--- Validating skill: jaspr-js-interop ---
+    Skill is valid.
+--- Validating skill: jaspr-pre-rendering-and-hydration ---
+    Skill is valid.
+--- Validating skill: jaspr-styling ---
+    Skill is valid.
