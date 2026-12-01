@@ -1,0 +1,6 @@
+ pubspec.yaml                    | 2 +-
+ test/custom_list.dart           | 5 ++---
+ test/equatable_config_test.dart | 2 +-
+ test/equatable_mixin_test.dart  | 4 ++--
+ test/equatable_test.dart        | 2 +-
+ 5 files changed, 7 insertions(+), 8 deletions(-)

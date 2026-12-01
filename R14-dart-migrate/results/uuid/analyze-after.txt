@@ -1,0 +1,5 @@
+Analyzing uuid...
+
+warning - analysis_options.yaml:8:7 - The lint rule 'one_member_abstracts' is deprecated and shouldn't be enabled. Try removing 'one_member_abstracts'. - deprecated_lint
+
+1 issue found.

@@ -1,0 +1,24 @@
+ example/src/either/chain_either.dart                |  8 ++++----
+ example/src/task/task_and_future.dart               | 16 ++++++++--------
+ example/src/task_either/async_flat_map/failure.dart |  6 +++---
+ example/src/task_either/async_flat_map/main.dart    |  4 ++--
+ example/src/task_either/overview.dart               |  2 +-
+ lib/src/either.dart                                 |  2 +-
+ lib/src/io.dart                                     |  2 +-
+ lib/src/io_either.dart                              |  2 +-
+ lib/src/io_option.dart                              |  2 +-
+ lib/src/option.dart                                 |  2 +-
+ lib/src/reader.dart                                 |  2 +-
+ lib/src/reader_task.dart                            |  2 +-
+ lib/src/reader_task_either.dart                     |  2 +-
+ lib/src/state.dart                                  |  2 +-
+ lib/src/state_async.dart                            |  2 +-
+ lib/src/task.dart                                   |  2 +-
+ lib/src/task_either.dart                            |  2 +-
+ lib/src/task_option.dart                            |  2 +-
+ pubspec.yaml                                        |  2 +-
+ test/src/either_test.dart                           |  4 ++--
+ test/src/io_either_test.dart                        |  4 ++--
+ test/src/reader_task_either_test.dart               |  4 ++--
+ test/src/task_either_test.dart                      |  8 ++++----
+ 23 files changed, 42 insertions(+), 42 deletions(-)

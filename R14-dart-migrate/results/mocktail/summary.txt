@@ -1,0 +1,7 @@
+pubget-before exit 0
+analyze-before exit 2 1 issue found.
+dryrun exit 0
+apply exit 0
+diff 
+pubget-after exit 0
+analyze-after exit 2 1 issue found.

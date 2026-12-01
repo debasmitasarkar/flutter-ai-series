@@ -1,0 +1,3 @@
+00:00 +195: test/equatable_test.dart: To String Equatable with ExplicitStringifyFalse stringify                                                                                                        
+00:00 +196: test/equatable_test.dart: To String Equatable with ExplicitStringifyFalse stringify                                                                                                        
+00:00 +196: All tests passed!                                                                                                                                                                          

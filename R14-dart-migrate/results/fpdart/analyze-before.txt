@@ -1,0 +1,10 @@
+Analyzing fpdart...
+
+warning - example/src/either/chain_either.dart:53:25 - The exception variable 'e' isn't used, so the 'catch' clause can be removed. Try removing the catch clause. - unused_catch_clause
+warning - example/src/task/task_and_future.dart:23:25 - The exception variable 'e' isn't used, so the 'catch' clause can be removed. Try removing the catch clause. - unused_catch_clause
+warning - example/src/task/task_and_future.dart:26:27 - The exception variable 'e' isn't used, so the 'catch' clause can be removed. Try removing the catch clause. - unused_catch_clause
+warning - example/src/task/task_and_future.dart:33:25 - The exception variable 'e' isn't used, so the 'catch' clause can be removed. Try removing the catch clause. - unused_catch_clause
+warning - example/src/task/task_and_future.dart:41:25 - The exception variable 'e' isn't used, so the 'catch' clause can be removed. Try removing the catch clause. - unused_catch_clause
+warning - example/src/task_either/overview.dart:7:25 - The exception variable 'e' isn't used, so the 'catch' clause can be removed. Try removing the catch clause. - unused_catch_clause
+
+6 issues found.

@@ -1,0 +1,140 @@
+Migrating package fpdart (dry run)...
+Migrating package fpdart (dry run): fpdart: 3.0.0 -> 3.1.0 (prepare)...
+Migrating package fpdart (dry run): fpdart: 3.0.0 -> 3.1.0 (bump)...
+Migrating package fpdart (dry run): fpdart: 3.1.0 -> 3.2.0 (prepare)...
+Migrating package fpdart (dry run): fpdart: 3.1.0 -> 3.2.0 (bump)...
+Migrating package fpdart (dry run): fpdart: 3.2.0 -> 3.3.0 (prepare)...
+Migrating package fpdart (dry run): fpdart: 3.2.0 -> 3.3.0 (bump)...
+Migrating package fpdart (dry run): fpdart: 3.3.0 -> 3.4.0 (prepare)...
+Migrating package fpdart (dry run): fpdart: 3.3.0 -> 3.4.0 (bump)...
+Migrating package fpdart (dry run): fpdart: 3.4.0 -> 3.5.0 (prepare)...
+Migrating package fpdart (dry run): fpdart: 3.4.0 -> 3.5.0 (bump)...
+Migrating package fpdart (dry run): fpdart: 3.5.0 -> 3.6.0 (prepare)...
+Migrating package fpdart (dry run): fpdart: 3.5.0 -> 3.6.0 (bump)...
+Migrating package fpdart (dry run): fpdart: 3.6.0 -> 3.7.0 (prepare)...
+Migrating package fpdart (dry run): fpdart: 3.6.0 -> 3.7.0 (bump)...
+Migrating package fpdart (dry run): fpdart: 3.7.0 -> 3.8.0 (prepare)...
+Migrating package fpdart (dry run): fpdart: 3.7.0 -> 3.8.0 (bump)...
+Migrating package fpdart (dry run): fpdart: 3.8.0 -> 3.9.0 (prepare)...
+Migrating package fpdart (dry run): fpdart: 3.8.0 -> 3.9.0 (bump)...
+Migrating package fpdart (dry run): fpdart: 3.9.0 -> 3.10.0 (prepare)...
+Migrating package fpdart (dry run): fpdart: 3.9.0 -> 3.10.0 (bump)...
+Migrating package fpdart (dry run): fpdart: 3.10.0 -> 3.11.0 (prepare)...
+Migrating package fpdart (dry run): fpdart: 3.10.0 -> 3.11.0 (bump)...
+Migrating package fpdart (dry run): fpdart: 3.11.0 -> 3.12.0 (prepare)...
+Migrating package fpdart (dry run): fpdart: 3.11.0 -> 3.12.0 (bump)...
+Migrating package fpdart (dry run): fpdart: 3.12.0 -> 3.13.0 (prepare)...
+Migrating package fpdart (dry run): fpdart: 3.12.0 -> 3.13.0 (bump)...
+Migrating package fpdart (dry run): fpdart: 3.13.0 -> 3.14.0 (prepare)...
+Migrating package fpdart (dry run): fpdart: 3.13.0 -> 3.14.0 (bump)...
+Migrating package fpdart (dry run): fpdart: 3.14.0 (checking for optional cleanup)...
+fpdart:
+  3.0.0 -> 3.1.0:
+    Preparatory changes:
+      0 changes would be made in 0 files.
+
+    SDK constraint:
+      Would bump >=3.0.0 <4.0.0 -> >=3.1.0 <4.0.0
+
+  3.1.0 -> 3.2.0:
+    Preparatory changes:
+      0 changes would be made in 0 files.
+
+    SDK constraint:
+      Would bump >=3.1.0 <4.0.0 -> >=3.2.0 <4.0.0
+
+  3.2.0 -> 3.3.0:
+    Preparatory changes:
+      0 changes would be made in 0 files.
+
+    SDK constraint:
+      Would bump >=3.2.0 <4.0.0 -> >=3.3.0 <4.0.0
+
+  3.3.0 -> 3.4.0:
+    Preparatory changes:
+      0 changes would be made in 0 files.
+
+    SDK constraint:
+      Would bump >=3.3.0 <4.0.0 -> >=3.4.0 <4.0.0
+
+  3.4.0 -> 3.5.0:
+    Preparatory changes:
+      0 changes would be made in 0 files.
+
+    SDK constraint:
+      Would bump >=3.4.0 <4.0.0 -> >=3.5.0 <4.0.0
+
+  3.5.0 -> 3.6.0:
+    Preparatory changes:
+      0 changes would be made in 0 files.
+
+    SDK constraint:
+      Would bump >=3.5.0 <4.0.0 -> >=3.6.0 <4.0.0
+
+  3.6.0 -> 3.7.0:
+    Preparatory changes:
+      0 changes would be made in 0 files.
+
+    SDK constraint:
+      Would bump >=3.6.0 <4.0.0 -> >=3.7.0 <4.0.0
+
+  3.7.0 -> 3.8.0:
+    Preparatory changes:
+      0 changes would be made in 0 files.
+
+    SDK constraint:
+      Would bump >=3.7.0 <4.0.0 -> >=3.8.0 <4.0.0
+
+  3.8.0 -> 3.9.0:
+    Preparatory changes:
+      0 changes would be made in 0 files.
+
+    SDK constraint:
+      Would bump >=3.8.0 <4.0.0 -> >=3.9.0 <4.0.0
+
+  3.9.0 -> 3.10.0:
+    Preparatory changes:
+      0 changes would be made in 0 files.
+
+    SDK constraint:
+      Would bump >=3.9.0 <4.0.0 -> >=3.10.0 <4.0.0
+
+  3.10.0 -> 3.11.0:
+    Preparatory changes:
+      0 changes would be made in 0 files.
+
+    SDK constraint:
+      Would bump >=3.10.0 <4.0.0 -> >=3.11.0 <4.0.0
+
+  3.11.0 -> 3.12.0:
+    Preparatory changes:
+      0 changes would be made in 0 files.
+
+    SDK constraint:
+      Would bump >=3.11.0 <4.0.0 -> >=3.12.0 <4.0.0
+
+  3.12.0 -> 3.13.0:
+    Preparatory changes:
+      6 changes would be made in 3 files.
+
+      fpdart/example/src/either/chain_either.dart
+        unused_catch_clause • 1 change
+
+      fpdart/example/src/task/task_and_future.dart
+        unused_catch_clause • 4 changes
+
+      fpdart/example/src/task_either/overview.dart
+        unused_catch_clause • 1 change
+
+    SDK constraint:
+      Would bump >=3.12.0 <4.0.0 -> >=3.13.0 <4.0.0
+
+  3.13.0 -> 3.14.0:
+    Preparatory changes:
+      0 changes would be made in 0 files.
+
+    SDK constraint:
+      Would bump >=3.13.0 <4.0.0 -> >=3.14.0 <4.0.0
+
+To apply the proposed changes, run:
+  dart migrate --apply --target-sdk=3.14.0

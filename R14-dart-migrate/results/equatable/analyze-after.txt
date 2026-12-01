@@ -1,0 +1,9 @@
+Analyzing equatable...
+
+  error - benchmarks/main.dart:1:8 - Target of URI doesn't exist: 'package:benchmarking/benchmarking.dart'. Try creating the file referenced by the URI, or try using a URI for a file that does exist. - uri_does_not_exist
+  error - benchmarks/main.dart:127:3 - The function 'syncBenchmark' isn't defined. Try importing the library that defines 'syncBenchmark', correcting the name to the name of an existing function, or defining a function named 'syncBenchmark'. - undefined_function
+warning - analysis_options.yaml:35:7 - The lint rule 'avoid_private_typedef_functions' is deprecated and shouldn't be enabled. Try removing 'avoid_private_typedef_functions'. - deprecated_lint
+warning - analysis_options.yaml:110:7 - The lint rule 'one_member_abstracts' is deprecated and shouldn't be enabled. Try removing 'one_member_abstracts'. - deprecated_lint
+warning - analysis_options.yaml:173:7 - The lint rule 'unnecessary_await_in_return' is deprecated and shouldn't be enabled. Try removing 'unnecessary_await_in_return'. - deprecated_lint
+
+5 issues found.

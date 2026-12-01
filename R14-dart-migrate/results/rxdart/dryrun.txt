@@ -1,0 +1,3 @@
+Migrating package rxdart (dry run)...
+rxdart:
+  Skipped (The package SDK version "2.12.0" is not supported for migration. It must be between 3.0.0 and 3.14.0.)

@@ -1,0 +1,3 @@
+00:16 +526 -10: test/src/extension/iterable_extension_test.dart: FpdartSequenceIterableIOEither sequenceIOEither Left                                                                                  
+00:16 +527 -10: test/src/extension/iterable_extension_test.dart: FpdartSequenceIterableIOEither sequenceIOEither Left                                                                                  
+00:16 +527 -10: Some tests failed.                                                                                                                                                                     

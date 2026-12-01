@@ -1,0 +1,50 @@
+Analyzing get_it...
+
+   info - example/lib/app_model.dart:1:1 - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - example/lib/main.dart:1:1 - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - example/lib/preview_wrapper.dart:1:1 - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib/get_it.dart:80:27 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - lib/get_it.dart:80:39 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - lib/get_it.dart:88:36 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - lib/get_it.dart:88:54 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - lib/get_it.dart:88:72 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - lib/get_it_impl.dart:33:10 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - lib/get_it_impl.dart:34:10 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - lib/get_it_impl.dart:35:19 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - lib/get_it_impl.dart:36:10 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - lib/get_it_impl.dart:37:10 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - lib/get_it_impl.dart:38:10 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - lib/get_it_impl.dart:39:10 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - lib/get_it_impl.dart:40:8 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - lib/get_it_impl.dart:41:10 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - lib/get_it_impl.dart:42:10 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - lib/get_it_impl.dart:43:10 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - lib/get_it_impl.dart:44:19 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - lib/get_it_impl.dart:45:19 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - lib/get_it_impl.dart:46:19 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - lib/get_it_impl.dart:47:10 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - lib/get_it_impl.dart:48:10 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - lib/get_it_impl.dart:147:11 - Field should be initialized in the field declaration. Try initializing the field where it's declared. - initialize_in_field_declaration
+   info - lib/get_it_impl.dart:515:20 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - lib/get_it_impl.dart:515:31 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - test/async_test.dart:12:28 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - test/async_test.dart:12:41 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - test/async_test.dart:19:10 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - test/async_test.dart:20:10 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - test/circular_self_resolution_test.dart:8:16 - The parameter 'b' is not used in the constructor. Try using the parameter or removing it. - avoid_unused_constructor_parameters
+   info - test/circular_self_resolution_test.dart:10:16 - The parameter 'a' is not used in the constructor. Try using the parameter or removing it. - avoid_unused_constructor_parameters
+   info - test/circular_self_resolution_test.dart:12:17 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - test/circular_self_resolution_test.dart:12:29 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - test/get_it_test.dart:42:28 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - test/get_it_test.dart:42:41 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - test/get_it_test.dart:51:46 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - test/on_created_test.dart:10:24 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - test/on_created_test.dart:18:29 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - test/parameter_type_validation_test.dart:49:25 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - test/parameter_type_validation_test.dart:54:23 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - test/scope_test.dart:12:23 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - test/scope_test.dart:24:40 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - test/scope_test.dart:24:62 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+   info - test/scope_test.dart:48:24 - Use a declaring parameter. Try using a declaring parameter. - use_declaring_parameters
+
+46 issues found.

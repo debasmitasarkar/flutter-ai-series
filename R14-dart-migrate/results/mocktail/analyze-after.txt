@@ -1,0 +1,5 @@
+Analyzing mocktail...
+
+warning - analysis_options.yaml:1:10 - The URI '../../analysis_options.yaml' included in '~/Documents/DebasmitaFlutterWork/r14lab/work/mocktail/analysis_options.yaml' can't be found when analyzing '~/Documents/DebasmitaFlutterWork/r14lab/work/mocktail'. - include_file_not_found
+
+1 issue found.

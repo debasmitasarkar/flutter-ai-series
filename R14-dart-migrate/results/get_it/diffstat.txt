@@ -1,0 +1,16 @@
+ example/pubspec.lock                     | 12 ++++++--
+ lib/get_it.dart                          | 20 ++++++-------
+ lib/get_it_impl.dart                     | 48 +++++++++++++++-----------------
+ pubspec.yaml                             |  2 +-
+ test/additional_coverage_test.dart       |  8 +++---
+ test/async_test.dart                     | 44 +++++++++++------------------
+ test/circular_self_resolution_test.dart  | 17 ++++-------
+ test/find_all_test.dart                  | 12 ++++----
+ test/get_it_test.dart                    | 28 +++++++++----------
+ test/on_created_test.dart                | 12 ++++----
+ test/parameter_type_validation_test.dart | 22 +++++++--------
+ test/scope_test.dart                     | 16 +++++------
+ test/skip_double_registration_test.dart  |  6 ++--
+ test/type_equality_test.dart             |  8 +++---
+ test/type_trick_test.dart                | 14 +++++-----
+ 15 files changed, 124 insertions(+), 145 deletions(-)

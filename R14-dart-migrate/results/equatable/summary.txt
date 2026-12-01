@@ -1,0 +1,7 @@
+pubget-before exit 0
+analyze-before exit 3 2 issues found.
+dryrun exit 0
+apply exit 0
+diff  5 files changed, 7 insertions(+), 8 deletions(-)
+pubget-after exit 0
+analyze-after exit 3 5 issues found.

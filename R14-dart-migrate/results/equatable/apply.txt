@@ -1,0 +1,195 @@
+Migrating package equatable...
+Migrating package equatable: equatable: 3.0.0 -> 3.1.0 (prepare)...
+Migrating package equatable: equatable: 3.0.0 -> 3.1.0 (bump)...
+Migrating package equatable: equatable: 3.1.0 (cleanup)...
+Migrating package equatable: equatable: 3.1.0 -> 3.2.0 (prepare)...
+Migrating package equatable: equatable: 3.1.0 -> 3.2.0 (bump)...
+Migrating package equatable: equatable: 3.2.0 (cleanup)...
+Migrating package equatable: equatable: 3.2.0 -> 3.3.0 (prepare)...
+Migrating package equatable: equatable: 3.2.0 -> 3.3.0 (bump)...
+Migrating package equatable: equatable: 3.3.0 (cleanup)...
+Migrating package equatable: equatable: 3.3.0 -> 3.4.0 (prepare)...
+Migrating package equatable: equatable: 3.3.0 -> 3.4.0 (bump)...
+Migrating package equatable: equatable: 3.4.0 (cleanup)...
+Migrating package equatable: equatable: 3.4.0 -> 3.5.0 (prepare)...
+Migrating package equatable: equatable: 3.4.0 -> 3.5.0 (bump)...
+Migrating package equatable: equatable: 3.5.0 (cleanup)...
+Migrating package equatable: equatable: 3.5.0 -> 3.6.0 (prepare)...
+Migrating package equatable: equatable: 3.5.0 -> 3.6.0 (bump)...
+Migrating package equatable: equatable: 3.6.0 (cleanup)...
+Migrating package equatable: equatable: 3.6.0 -> 3.7.0 (prepare)...
+Migrating package equatable: equatable: 3.6.0 -> 3.7.0 (bump)...
+Migrating package equatable: equatable: 3.7.0 (cleanup)...
+Migrating package equatable: equatable: 3.7.0 -> 3.8.0 (prepare)...
+Migrating package equatable: equatable: 3.7.0 -> 3.8.0 (bump)...
+Migrating package equatable: equatable: 3.8.0 (cleanup)...
+Migrating package equatable: equatable: 3.8.0 -> 3.9.0 (prepare)...
+Migrating package equatable: equatable: 3.8.0 -> 3.9.0 (bump)...
+Migrating package equatable: equatable: 3.9.0 (cleanup)...
+Migrating package equatable: equatable: 3.9.0 -> 3.10.0 (prepare)...
+Migrating package equatable: equatable: 3.9.0 -> 3.10.0 (bump)...
+Migrating package equatable: equatable: 3.10.0 (cleanup)...
+Migrating package equatable: equatable: 3.10.0 -> 3.11.0 (prepare)...
+Migrating package equatable: equatable: 3.10.0 -> 3.11.0 (bump)...
+Migrating package equatable: equatable: 3.11.0 (cleanup)...
+Migrating package equatable: equatable: 3.11.0 -> 3.12.0 (prepare)...
+Migrating package equatable: equatable: 3.11.0 -> 3.12.0 (bump)...
+Migrating package equatable: equatable: 3.12.0 (cleanup)...
+Migrating package equatable: equatable: 3.12.0 -> 3.13.0 (prepare)...
+Migrating package equatable: equatable: 3.12.0 -> 3.13.0 (bump)...
+Migrating package equatable: equatable: 3.13.0 (cleanup)...
+Migrating package equatable: equatable: 3.13.0 -> 3.14.0 (prepare)...
+Migrating package equatable: equatable: 3.13.0 -> 3.14.0 (bump)...
+Migrating package equatable: equatable: 3.14.0 (cleanup)...
+equatable:
+  3.0.0 -> 3.1.0:
+    Preparatory changes:
+      0 changes made in 0 files.
+
+    SDK constraint:
+      Bumped >=3.0.0 <4.0.0 -> >=3.1.0 <4.0.0
+
+    Cleanup changes:
+      0 changes made in 0 files.
+
+  3.1.0 -> 3.2.0:
+    Preparatory changes:
+      0 changes made in 0 files.
+
+    SDK constraint:
+      Bumped >=3.1.0 <4.0.0 -> >=3.2.0 <4.0.0
+
+    Cleanup changes:
+      0 changes made in 0 files.
+
+  3.2.0 -> 3.3.0:
+    Preparatory changes:
+      0 changes made in 0 files.
+
+    SDK constraint:
+      Bumped >=3.2.0 <4.0.0 -> >=3.3.0 <4.0.0
+
+    Cleanup changes:
+      0 changes made in 0 files.
+
+  3.3.0 -> 3.4.0:
+    Preparatory changes:
+      0 changes made in 0 files.
+
+    SDK constraint:
+      Bumped >=3.3.0 <4.0.0 -> >=3.4.0 <4.0.0
+
+    Cleanup changes:
+      0 changes made in 0 files.
+
+  3.4.0 -> 3.5.0:
+    Preparatory changes:
+      0 changes made in 0 files.
+
+    SDK constraint:
+      Bumped >=3.4.0 <4.0.0 -> >=3.5.0 <4.0.0
+
+    Cleanup changes:
+      0 changes made in 0 files.
+
+  3.5.0 -> 3.6.0:
+    Preparatory changes:
+      0 changes made in 0 files.
+
+    SDK constraint:
+      Bumped >=3.5.0 <4.0.0 -> >=3.6.0 <4.0.0
+
+    Cleanup changes:
+      0 changes made in 0 files.
+
+  3.6.0 -> 3.7.0:
+    Preparatory changes:
+      0 changes made in 0 files.
+
+    SDK constraint:
+      Bumped >=3.6.0 <4.0.0 -> >=3.7.0 <4.0.0
+
+    Cleanup changes:
+      0 changes made in 0 files.
+
+  3.7.0 -> 3.8.0:
+    Preparatory changes:
+      0 changes made in 0 files.
+
+    SDK constraint:
+      Bumped >=3.7.0 <4.0.0 -> >=3.8.0 <4.0.0
+
+    Cleanup changes:
+      0 changes made in 0 files.
+
+  3.8.0 -> 3.9.0:
+    Preparatory changes:
+      0 changes made in 0 files.
+
+    SDK constraint:
+      Bumped >=3.8.0 <4.0.0 -> >=3.9.0 <4.0.0
+
+    Cleanup changes:
+      0 changes made in 0 files.
+
+  3.9.0 -> 3.10.0:
+    Preparatory changes:
+      0 changes made in 0 files.
+
+    SDK constraint:
+      Bumped >=3.9.0 <4.0.0 -> >=3.10.0 <4.0.0
+
+    Cleanup changes:
+      0 changes made in 0 files.
+
+  3.10.0 -> 3.11.0:
+    Preparatory changes:
+      0 changes made in 0 files.
+
+    SDK constraint:
+      Bumped >=3.10.0 <4.0.0 -> >=3.11.0 <4.0.0
+
+    Cleanup changes:
+      0 changes made in 0 files.
+
+  3.11.0 -> 3.12.0:
+    Preparatory changes:
+      0 changes made in 0 files.
+
+    SDK constraint:
+      Bumped >=3.11.0 <4.0.0 -> >=3.12.0 <4.0.0
+
+    Cleanup changes:
+      0 changes made in 0 files.
+
+  3.12.0 -> 3.13.0:
+    Preparatory changes:
+      1 change made in 1 file.
+
+      equatable/test/custom_list.dart
+        prefer_initializing_formals • 1 change
+
+    SDK constraint:
+      Bumped >=3.12.0 <4.0.0 -> >=3.13.0 <4.0.0
+
+    Cleanup changes:
+      4 changes made in 3 files.
+
+      equatable/test/equatable_config_test.dart
+        empty_container_bodies • 1 change
+
+      equatable/test/equatable_mixin_test.dart
+        empty_container_bodies • 2 changes
+
+      equatable/test/equatable_test.dart
+        empty_container_bodies • 1 change
+
+  3.13.0 -> 3.14.0:
+    Preparatory changes:
+      0 changes made in 0 files.
+
+    SDK constraint:
+      Bumped >=3.13.0 <4.0.0 -> >=3.14.0 <4.0.0
+
+    Cleanup changes:
+      0 changes made in 0 files.
