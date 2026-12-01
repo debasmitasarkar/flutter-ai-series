@@ -29,6 +29,7 @@ I'm a Google Developer Expert for Flutter and Dart.
 | Flutter 3.50 Made Platform Channels Optional. I Timed 10,000 Native Calls Both Ways. | [R12-direct-native-interop](R12-direct-native-interop) | https://medium.com/p/61fe0ad71261 |
 | I Turned On Flutter 3.50's --no-deprecated-js-interop. The Build Passed. The App Spoke English to a German. | [R08-js-interop-audit](R08-js-interop-audit) | https://medium.com/p/9123cc454b60 |
 | Flutter Packages vs Dart's New Upgrade Tool | [R14-dart-migrate](R14-dart-migrate) (run script + logs) | https://medium.com/p/a101fc2eda69 |
+| The Two Gradle Lines AGP 10 Will Delete | [R13-built-in-kotlin](R13-built-in-kotlin) (scripts, old + fixed plugin, logs) | https://medium.com/p/524219ab1a5f |
 
 ## How the folders work
 

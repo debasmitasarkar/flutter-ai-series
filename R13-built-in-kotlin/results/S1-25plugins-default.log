@@ -1,0 +1,1280 @@
+> Task :gradle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle:pluginDescriptors UP-TO-DATE
+> Task :gradle:processResources UP-TO-DATE
+
+> Task :gradle:compileKotlin
+w: file://~/fvm/versions/3.50.1/packages/flutter_tools/gradle/src/main/kotlin/Deeplink.kt:13:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to property.
+- To opt in to applying to both value parameter and property, add '-Xannotation-default-target=param-property' to your compiler arguments.
+- To keep applying to the value parameter only, use the '@param:' annotation target.
+
+See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+w: file://~/fvm/versions/3.50.1/packages/flutter_tools/gradle/src/main/kotlin/Deeplink.kt:15:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to property.
+- To opt in to applying to both value parameter and property, add '-Xannotation-default-target=param-property' to your compiler arguments.
+- To keep applying to the value parameter only, use the '@param:' annotation target.
+
+See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+w: file://~/fvm/versions/3.50.1/packages/flutter_tools/gradle/src/main/kotlin/Deeplink.kt:17:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to property.
+- To opt in to applying to both value parameter and property, add '-Xannotation-default-target=param-property' to your compiler arguments.
+- To keep applying to the value parameter only, use the '@param:' annotation target.
+
+See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+w: file://~/fvm/versions/3.50.1/packages/flutter_tools/gradle/src/main/kotlin/Deeplink.kt:19:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to property.
+- To opt in to applying to both value parameter and property, add '-Xannotation-default-target=param-property' to your compiler arguments.
+- To keep applying to the value parameter only, use the '@param:' annotation target.
+
+See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+w: file://~/fvm/versions/3.50.1/packages/flutter_tools/gradle/src/main/kotlin/FlutterPluginUtils.kt:777:29 Condition is always 'true'.
+
+> Task :gradle:compileJava NO-SOURCE
+> Task :gradle:compileGroovy NO-SOURCE
+> Task :gradle:classes UP-TO-DATE
+> Task :gradle:jar UP-TO-DATE
+
+> Configure project :app
+w: file://~/Documents/DebasmitaFlutterWork/r13lab/survey_app/android/app/build.gradle.kts:7:1: 'fun Project.android(configure: Action<BaseAppModuleExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.ApplicationExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':app' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+Problem found: Deprecated 'org.jetbrains.kotlin.android' plugin usage (id: kotlin:kgp:deprecation:deprecated-kotlin-android-plugin)
+  Deprecated 'org.jetbrains.kotlin.android' plugin usage
+    The 'org.jetbrains.kotlin.android' plugin in project ':app' is no longer required for Kotlin support since AGP 9.0.
+    Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+    Documentation: https://kotl.in/gradle/agp-built-in-kotlin
+
+> Configure project :android_file_picker
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':android_file_picker' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+Problem found: Deprecated 'org.jetbrains.kotlin.android' plugin usage (id: kotlin:kgp:deprecation:deprecated-kotlin-android-plugin)
+  Deprecated 'org.jetbrains.kotlin.android' plugin usage
+    The 'org.jetbrains.kotlin.android' plugin in project ':android_file_picker' is no longer required for Kotlin support since AGP 9.0.
+    Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+    Documentation: https://kotl.in/gradle/agp-built-in-kotlin
+
+> Configure project :audioplayers_android
+Build file '~/.pub-cache/hosted/pub.dev/audioplayers_android-5.3.0/android/build.gradle': line 1
+Properties should be assigned using the 'propName = value' syntax. Setting a property via the Gradle-generated 'propName value' or 'propName(value)' syntax in Groovy DSL has been deprecated. This is scheduled to be removed in Gradle 10. Use assignment ('group = <value>') instead. Consult the upgrading guide for further information: https://docs.gradle.org/9.5.0/userguide/upgrading_version_8.html#groovy_space_assignment_syntax
+	at build_5zr2dv6ain63ntkzfu7awgosp.run(~/.pub-cache/hosted/pub.dev/audioplayers_android-5.3.0/android/build.gradle:1)
+	(Run with --stacktrace to get the full stack trace of this deprecation warning.)
+Build file '~/.pub-cache/hosted/pub.dev/audioplayers_android-5.3.0/android/build.gradle': line 2
+Properties should be assigned using the 'propName = value' syntax. Setting a property via the Gradle-generated 'propName value' or 'propName(value)' syntax in Groovy DSL has been deprecated. This is scheduled to be removed in Gradle 10. Use assignment ('version = <value>') instead. Consult the upgrading guide for further information: https://docs.gradle.org/9.5.0/userguide/upgrading_version_8.html#groovy_space_assignment_syntax
+	at build_5zr2dv6ain63ntkzfu7awgosp.run(~/.pub-cache/hosted/pub.dev/audioplayers_android-5.3.0/android/build.gradle:2)
+	(Run with --stacktrace to get the full stack trace of this deprecation warning.)
+Build file '~/.pub-cache/hosted/pub.dev/audioplayers_android-5.3.0/android/build.gradle': line 35
+Properties should be assigned using the 'propName = value' syntax. Setting a property via the Gradle-generated 'propName value' or 'propName(value)' syntax in Groovy DSL has been deprecated. This is scheduled to be removed in Gradle 10. Use assignment ('namespace = <value>') instead. Consult the upgrading guide for further information: https://docs.gradle.org/9.5.0/userguide/upgrading_version_8.html#groovy_space_assignment_syntax
+	at build_5zr2dv6ain63ntkzfu7awgosp$_run_closure2.doCall$original(~/.pub-cache/hosted/pub.dev/audioplayers_android-5.3.0/android/build.gradle:35)
+	(Run with --stacktrace to get the full stack trace of this deprecation warning.)
+	at build_5zr2dv6ain63ntkzfu7awgosp.run(~/.pub-cache/hosted/pub.dev/audioplayers_android-5.3.0/android/build.gradle:30)
+	(Run with --stacktrace to get the full stack trace of this deprecation warning.)
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':audioplayers_android' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+Problem found: Deprecated 'org.jetbrains.kotlin.android' plugin usage (id: kotlin:kgp:deprecation:deprecated-kotlin-android-plugin)
+  Deprecated 'org.jetbrains.kotlin.android' plugin usage
+    The 'org.jetbrains.kotlin.android' plugin in project ':audioplayers_android' is no longer required for Kotlin support since AGP 9.0.
+    Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+    Documentation: https://kotl.in/gradle/agp-built-in-kotlin
+
+> Configure project :camera_android_camerax
+w: file://~/.pub-cache/hosted/pub.dev/camera_android_camerax-0.7.6+3/android/build.gradle.kts:34:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':camera_android_camerax' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+Problem found: Deprecated 'org.jetbrains.kotlin.android' plugin usage (id: kotlin:kgp:deprecation:deprecated-kotlin-android-plugin)
+  Deprecated 'org.jetbrains.kotlin.android' plugin usage
+    The 'org.jetbrains.kotlin.android' plugin in project ':camera_android_camerax' is no longer required for Kotlin support since AGP 9.0.
+    Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+    Documentation: https://kotl.in/gradle/agp-built-in-kotlin
+
+> Configure project :connectivity_plus
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':connectivity_plus' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+Problem found: Deprecated 'org.jetbrains.kotlin.android' plugin usage (id: kotlin:kgp:deprecation:deprecated-kotlin-android-plugin)
+  Deprecated 'org.jetbrains.kotlin.android' plugin usage
+    The 'org.jetbrains.kotlin.android' plugin in project ':connectivity_plus' is no longer required for Kotlin support since AGP 9.0.
+    Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+    Documentation: https://kotl.in/gradle/agp-built-in-kotlin
+
+> Configure project :device_info_plus
+w: file://~/.pub-cache/hosted/pub.dev/device_info_plus-13.3.0/android/build.gradle.kts:47:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':device_info_plus' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+Problem found: Deprecated 'org.jetbrains.kotlin.android' plugin usage (id: kotlin:kgp:deprecation:deprecated-kotlin-android-plugin)
+  Deprecated 'org.jetbrains.kotlin.android' plugin usage
+    The 'org.jetbrains.kotlin.android' plugin in project ':device_info_plus' is no longer required for Kotlin support since AGP 9.0.
+    Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+    Documentation: https://kotl.in/gradle/agp-built-in-kotlin
+
+> Configure project :firebase_core
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':firebase_core' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+Problem found: Deprecated 'org.jetbrains.kotlin.android' plugin usage (id: kotlin:kgp:deprecation:deprecated-kotlin-android-plugin)
+  Deprecated 'org.jetbrains.kotlin.android' plugin usage
+    The 'org.jetbrains.kotlin.android' plugin in project ':firebase_core' is no longer required for Kotlin support since AGP 9.0.
+    Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+    Documentation: https://kotl.in/gradle/agp-built-in-kotlin
+
+> Configure project :firebase_messaging
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':firebase_messaging' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+Problem found: Deprecated 'org.jetbrains.kotlin.android' plugin usage (id: kotlin:kgp:deprecation:deprecated-kotlin-android-plugin)
+  Deprecated 'org.jetbrains.kotlin.android' plugin usage
+    The 'org.jetbrains.kotlin.android' plugin in project ':firebase_messaging' is no longer required for Kotlin support since AGP 9.0.
+    Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+    Documentation: https://kotl.in/gradle/agp-built-in-kotlin
+
+> Configure project :flutter_local_notifications
+w: file://~/.pub-cache/hosted/pub.dev/flutter_local_notifications-23.0.4/android/build.gradle.kts:26:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':flutter_local_notifications' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+Problem found: Deprecated 'org.jetbrains.kotlin.android' plugin usage (id: kotlin:kgp:deprecation:deprecated-kotlin-android-plugin)
+  Deprecated 'org.jetbrains.kotlin.android' plugin usage
+    The 'org.jetbrains.kotlin.android' plugin in project ':flutter_local_notifications' is no longer required for Kotlin support since AGP 9.0.
+    Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+    Documentation: https://kotl.in/gradle/agp-built-in-kotlin
+
+> Configure project :flutter_plugin_android_lifecycle
+w: file://~/.pub-cache/hosted/pub.dev/flutter_plugin_android_lifecycle-2.0.35/android/build.gradle.kts:26:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':flutter_plugin_android_lifecycle' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+Problem found: Deprecated 'org.jetbrains.kotlin.android' plugin usage (id: kotlin:kgp:deprecation:deprecated-kotlin-android-plugin)
+  Deprecated 'org.jetbrains.kotlin.android' plugin usage
+    The 'org.jetbrains.kotlin.android' plugin in project ':flutter_plugin_android_lifecycle' is no longer required for Kotlin support since AGP 9.0.
+    Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+    Documentation: https://kotl.in/gradle/agp-built-in-kotlin
+
+> Configure project :flutter_secure_storage
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':flutter_secure_storage' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+Problem found: Deprecated 'org.jetbrains.kotlin.android' plugin usage (id: kotlin:kgp:deprecation:deprecated-kotlin-android-plugin)
+  Deprecated 'org.jetbrains.kotlin.android' plugin usage
+    The 'org.jetbrains.kotlin.android' plugin in project ':flutter_secure_storage' is no longer required for Kotlin support since AGP 9.0.
+    Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+    Documentation: https://kotl.in/gradle/agp-built-in-kotlin
+
+> Configure project :geolocator_android
+Build file '~/.pub-cache/hosted/pub.dev/geolocator_android-5.2.1/android/build.gradle': line 1
+Properties should be assigned using the 'propName = value' syntax. Setting a property via the Gradle-generated 'propName value' or 'propName(value)' syntax in Groovy DSL has been deprecated. This is scheduled to be removed in Gradle 10. Use assignment ('group = <value>') instead. Consult the upgrading guide for further information: https://docs.gradle.org/9.5.0/userguide/upgrading_version_8.html#groovy_space_assignment_syntax
+	at build_ddfboky5qs0dieb1rwat3y0w1.run(~/.pub-cache/hosted/pub.dev/geolocator_android-5.2.1/android/build.gradle:1)
+	(Run with --stacktrace to get the full stack trace of this deprecation warning.)
+Build file '~/.pub-cache/hosted/pub.dev/geolocator_android-5.2.1/android/build.gradle': line 2
+Properties should be assigned using the 'propName = value' syntax. Setting a property via the Gradle-generated 'propName value' or 'propName(value)' syntax in Groovy DSL has been deprecated. This is scheduled to be removed in Gradle 10. Use assignment ('version = <value>') instead. Consult the upgrading guide for further information: https://docs.gradle.org/9.5.0/userguide/upgrading_version_8.html#groovy_space_assignment_syntax
+	at build_ddfboky5qs0dieb1rwat3y0w1.run(~/.pub-cache/hosted/pub.dev/geolocator_android-5.2.1/android/build.gradle:2)
+	(Run with --stacktrace to get the full stack trace of this deprecation warning.)
+Build file '~/.pub-cache/hosted/pub.dev/geolocator_android-5.2.1/android/build.gradle': line 26
+Properties should be assigned using the 'propName = value' syntax. Setting a property via the Gradle-generated 'propName value' or 'propName(value)' syntax in Groovy DSL has been deprecated. This is scheduled to be removed in Gradle 10. Use assignment ('namespace = <value>') instead. Consult the upgrading guide for further information: https://docs.gradle.org/9.5.0/userguide/upgrading_version_8.html#groovy_space_assignment_syntax
+	at build_ddfboky5qs0dieb1rwat3y0w1$_run_closure2.doCall$original(~/.pub-cache/hosted/pub.dev/geolocator_android-5.2.1/android/build.gradle:26)
+	(Run with --stacktrace to get the full stack trace of this deprecation warning.)
+	at build_ddfboky5qs0dieb1rwat3y0w1.run(~/.pub-cache/hosted/pub.dev/geolocator_android-5.2.1/android/build.gradle:24)
+	(Run with --stacktrace to get the full stack trace of this deprecation warning.)
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':geolocator_android' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+Problem found: Deprecated 'org.jetbrains.kotlin.android' plugin usage (id: kotlin:kgp:deprecation:deprecated-kotlin-android-plugin)
+  Deprecated 'org.jetbrains.kotlin.android' plugin usage
+    The 'org.jetbrains.kotlin.android' plugin in project ':geolocator_android' is no longer required for Kotlin support since AGP 9.0.
+    Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+    Documentation: https://kotl.in/gradle/agp-built-in-kotlin
+
+> Configure project :google_maps_flutter_android
+w: file://~/.pub-cache/hosted/pub.dev/google_maps_flutter_android-2.21.0/android/build.gradle.kts:34:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':google_maps_flutter_android' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+Problem found: Deprecated 'org.jetbrains.kotlin.android' plugin usage (id: kotlin:kgp:deprecation:deprecated-kotlin-android-plugin)
+  Deprecated 'org.jetbrains.kotlin.android' plugin usage
+    The 'org.jetbrains.kotlin.android' plugin in project ':google_maps_flutter_android' is no longer required for Kotlin support since AGP 9.0.
+    Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+    Documentation: https://kotl.in/gradle/agp-built-in-kotlin
+
+> Configure project :image_picker_android
+w: file://~/.pub-cache/hosted/pub.dev/image_picker_android-0.8.13+25/android/build.gradle.kts:34:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':image_picker_android' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+Problem found: Deprecated 'org.jetbrains.kotlin.android' plugin usage (id: kotlin:kgp:deprecation:deprecated-kotlin-android-plugin)
+  Deprecated 'org.jetbrains.kotlin.android' plugin usage
+    The 'org.jetbrains.kotlin.android' plugin in project ':image_picker_android' is no longer required for Kotlin support since AGP 9.0.
+    Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+    Documentation: https://kotl.in/gradle/agp-built-in-kotlin
+
+> Configure project :in_app_purchase_android
+w: file://~/.pub-cache/hosted/pub.dev/in_app_purchase_android-0.5.5/android/build.gradle.kts:34:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':in_app_purchase_android' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+Problem found: Deprecated 'org.jetbrains.kotlin.android' plugin usage (id: kotlin:kgp:deprecation:deprecated-kotlin-android-plugin)
+  Deprecated 'org.jetbrains.kotlin.android' plugin usage
+    The 'org.jetbrains.kotlin.android' plugin in project ':in_app_purchase_android' is no longer required for Kotlin support since AGP 9.0.
+    Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+    Documentation: https://kotl.in/gradle/agp-built-in-kotlin
+
+> Configure project :jni
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':jni' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+
+> Configure project :jni_flutter
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':jni_flutter' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+
+> Configure project :local_auth_android
+w: file://~/.pub-cache/hosted/pub.dev/local_auth_android-2.3.1/android/build.gradle.kts:34:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':local_auth_android' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+
+> Configure project :mobile_scanner
+w: file://~/.pub-cache/hosted/pub.dev/mobile_scanner-7.5.0/android/build.gradle.kts:23:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':mobile_scanner' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+
+> Configure project :package_info_plus
+w: file://~/.pub-cache/hosted/pub.dev/package_info_plus-10.2.2/android/build.gradle.kts:47:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':package_info_plus' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+
+> Configure project :permission_handler_android
+w: file://~/.pub-cache/hosted/pub.dev/permission_handler_android-14.1.1/android/build.gradle.kts:28:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: file://~/.pub-cache/hosted/pub.dev/permission_handler_android-14.1.1/android/build.gradle.kts:40:18: 'fun srcDirs(vararg srcDirs: Any): Any' is deprecated. Use `directories` mutable set instead.
+w: file://~/.pub-cache/hosted/pub.dev/permission_handler_android-14.1.1/android/build.gradle.kts:43:18: 'fun srcDirs(vararg srcDirs: Any): Any' is deprecated. Use `directories` mutable set instead.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':permission_handler_android' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+
+> Configure project :share_plus
+w: file://~/.pub-cache/hosted/pub.dev/share_plus-13.3.1/android/build.gradle.kts:48:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':share_plus' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+
+> Configure project :shared_preferences_android
+w: file://~/.pub-cache/hosted/pub.dev/shared_preferences_android-2.5.5/android/build.gradle.kts:40:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':shared_preferences_android' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+
+> Configure project :sqflite_android
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':sqflite_android' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+
+> Configure project :url_launcher_android
+w: file://~/.pub-cache/hosted/pub.dev/url_launcher_android-6.3.35/android/build.gradle.kts:34:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':url_launcher_android' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+
+> Configure project :video_player_android
+w: file://~/.pub-cache/hosted/pub.dev/video_player_android-2.13.0/android/build.gradle.kts:34:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':video_player_android' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+
+> Configure project :wakelock_plus
+Build file '~/.pub-cache/hosted/pub.dev/wakelock_plus-1.8.2/android/build.gradle': line 11
+Properties should be assigned using the 'propName = value' syntax. Setting a property via the Gradle-generated 'propName value' or 'propName(value)' syntax in Groovy DSL has been deprecated. This is scheduled to be removed in Gradle 10. Use assignment ('group = <value>') instead. Consult the upgrading guide for further information: https://docs.gradle.org/9.5.0/userguide/upgrading_version_8.html#groovy_space_assignment_syntax
+	at build_5o7cd53m9hc3tgg4djet083rq.run(~/.pub-cache/hosted/pub.dev/wakelock_plus-1.8.2/android/build.gradle:11)
+	(Run with --stacktrace to get the full stack trace of this deprecation warning.)
+Build file '~/.pub-cache/hosted/pub.dev/wakelock_plus-1.8.2/android/build.gradle': line 12
+Properties should be assigned using the 'propName = value' syntax. Setting a property via the Gradle-generated 'propName value' or 'propName(value)' syntax in Groovy DSL has been deprecated. This is scheduled to be removed in Gradle 10. Use assignment ('version = <value>') instead. Consult the upgrading guide for further information: https://docs.gradle.org/9.5.0/userguide/upgrading_version_8.html#groovy_space_assignment_syntax
+	at build_5o7cd53m9hc3tgg4djet083rq.run(~/.pub-cache/hosted/pub.dev/wakelock_plus-1.8.2/android/build.gradle:12)
+	(Run with --stacktrace to get the full stack trace of this deprecation warning.)
+Build file '~/.pub-cache/hosted/pub.dev/wakelock_plus-1.8.2/android/build.gradle': line 15
+Properties should be assigned using the 'propName = value' syntax. Setting a property via the Gradle-generated 'propName value' or 'propName(value)' syntax in Groovy DSL has been deprecated. This is scheduled to be removed in Gradle 10. Use assignment ('namespace = <value>') instead. Consult the upgrading guide for further information: https://docs.gradle.org/9.5.0/userguide/upgrading_version_8.html#groovy_space_assignment_syntax
+	at build_5o7cd53m9hc3tgg4djet083rq$_run_closure1.doCall$original(~/.pub-cache/hosted/pub.dev/wakelock_plus-1.8.2/android/build.gradle:15)
+	(Run with --stacktrace to get the full stack trace of this deprecation warning.)
+	at build_5o7cd53m9hc3tgg4djet083rq.run(~/.pub-cache/hosted/pub.dev/wakelock_plus-1.8.2/android/build.gradle:14)
+	(Run with --stacktrace to get the full stack trace of this deprecation warning.)
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':wakelock_plus' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+
+> Configure project :webview_flutter_android
+w: file://~/.pub-cache/hosted/pub.dev/webview_flutter_android-4.14.1/android/build.gradle.kts:34:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':webview_flutter_android' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+
+> Task :app:DebugMinSdkCheck
+> Task :android_file_picker:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :android_file_picker:preBuild UP-TO-DATE
+> Task :android_file_picker:preDebugBuild UP-TO-DATE
+> Task :android_file_picker:generateDebugResources UP-TO-DATE
+> Task :android_file_picker:packageDebugResources UP-TO-DATE
+> Task :android_file_picker:processDebugNavigationResources UP-TO-DATE
+> Task :android_file_picker:parseDebugLocalResources UP-TO-DATE
+> Task :android_file_picker:generateDebugRFile UP-TO-DATE
+> Task :android_file_picker:javaPreCompileDebug UP-TO-DATE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:validateCompileSdkVersion
+> Task :app:preBuild
+> Task :app:preDebugBuild
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :audioplayers_android:preBuild UP-TO-DATE
+> Task :audioplayers_android:preDebugBuild UP-TO-DATE
+> Task :audioplayers_android:processDebugNavigationResources UP-TO-DATE
+> Task :camera_android_camerax:preBuild UP-TO-DATE
+> Task :camera_android_camerax:preDebugBuild UP-TO-DATE
+> Task :camera_android_camerax:processDebugNavigationResources UP-TO-DATE
+> Task :connectivity_plus:preBuild UP-TO-DATE
+> Task :connectivity_plus:preDebugBuild UP-TO-DATE
+> Task :connectivity_plus:processDebugNavigationResources UP-TO-DATE
+> Task :device_info_plus:preBuild UP-TO-DATE
+> Task :device_info_plus:preDebugBuild UP-TO-DATE
+> Task :device_info_plus:processDebugNavigationResources UP-TO-DATE
+> Task :firebase_core:preBuild UP-TO-DATE
+> Task :firebase_core:preDebugBuild UP-TO-DATE
+> Task :firebase_core:processDebugNavigationResources UP-TO-DATE
+> Task :firebase_messaging:preBuild UP-TO-DATE
+> Task :firebase_messaging:preDebugBuild UP-TO-DATE
+> Task :firebase_messaging:processDebugNavigationResources UP-TO-DATE
+> Task :flutter_local_notifications:preBuild UP-TO-DATE
+> Task :flutter_local_notifications:preDebugBuild UP-TO-DATE
+> Task :flutter_local_notifications:processDebugNavigationResources UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:preBuild UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:preDebugBuild UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:processDebugNavigationResources UP-TO-DATE
+> Task :flutter_secure_storage:preBuild UP-TO-DATE
+> Task :flutter_secure_storage:preDebugBuild UP-TO-DATE
+> Task :flutter_secure_storage:processDebugNavigationResources UP-TO-DATE
+> Task :geolocator_android:preBuild UP-TO-DATE
+> Task :geolocator_android:preDebugBuild UP-TO-DATE
+> Task :geolocator_android:processDebugNavigationResources UP-TO-DATE
+> Task :google_maps_flutter_android:preBuild UP-TO-DATE
+> Task :google_maps_flutter_android:preDebugBuild UP-TO-DATE
+> Task :google_maps_flutter_android:processDebugNavigationResources UP-TO-DATE
+> Task :image_picker_android:preBuild UP-TO-DATE
+> Task :image_picker_android:preDebugBuild UP-TO-DATE
+> Task :image_picker_android:processDebugNavigationResources UP-TO-DATE
+> Task :in_app_purchase_android:preBuild UP-TO-DATE
+> Task :in_app_purchase_android:preDebugBuild UP-TO-DATE
+> Task :in_app_purchase_android:processDebugNavigationResources UP-TO-DATE
+> Task :jni:preBuild UP-TO-DATE
+> Task :jni:preDebugBuild UP-TO-DATE
+> Task :jni:processDebugNavigationResources UP-TO-DATE
+> Task :jni_flutter:preBuild UP-TO-DATE
+> Task :jni_flutter:preDebugBuild UP-TO-DATE
+> Task :jni_flutter:processDebugNavigationResources UP-TO-DATE
+> Task :local_auth_android:preBuild UP-TO-DATE
+> Task :local_auth_android:preDebugBuild UP-TO-DATE
+> Task :local_auth_android:processDebugNavigationResources UP-TO-DATE
+> Task :mobile_scanner:preBuild UP-TO-DATE
+> Task :mobile_scanner:preDebugBuild UP-TO-DATE
+> Task :mobile_scanner:processDebugNavigationResources UP-TO-DATE
+> Task :package_info_plus:preBuild UP-TO-DATE
+> Task :package_info_plus:preDebugBuild UP-TO-DATE
+> Task :package_info_plus:processDebugNavigationResources UP-TO-DATE
+> Task :permission_handler_android:preBuild UP-TO-DATE
+> Task :permission_handler_android:preDebugBuild UP-TO-DATE
+> Task :permission_handler_android:processDebugNavigationResources UP-TO-DATE
+> Task :share_plus:preBuild UP-TO-DATE
+> Task :share_plus:preDebugBuild UP-TO-DATE
+> Task :share_plus:processDebugNavigationResources UP-TO-DATE
+> Task :shared_preferences_android:preBuild UP-TO-DATE
+> Task :shared_preferences_android:preDebugBuild UP-TO-DATE
+> Task :shared_preferences_android:processDebugNavigationResources UP-TO-DATE
+> Task :sqflite_android:preBuild UP-TO-DATE
+> Task :sqflite_android:preDebugBuild UP-TO-DATE
+> Task :sqflite_android:processDebugNavigationResources UP-TO-DATE
+> Task :url_launcher_android:preBuild UP-TO-DATE
+> Task :url_launcher_android:preDebugBuild UP-TO-DATE
+> Task :url_launcher_android:processDebugNavigationResources UP-TO-DATE
+> Task :video_player_android:preBuild UP-TO-DATE
+> Task :video_player_android:preDebugBuild UP-TO-DATE
+> Task :video_player_android:processDebugNavigationResources UP-TO-DATE
+> Task :wakelock_plus:preBuild UP-TO-DATE
+> Task :wakelock_plus:preDebugBuild UP-TO-DATE
+> Task :wakelock_plus:processDebugNavigationResources UP-TO-DATE
+> Task :webview_flutter_android:preBuild UP-TO-DATE
+> Task :webview_flutter_android:preDebugBuild UP-TO-DATE
+> Task :webview_flutter_android:processDebugNavigationResources UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :audioplayers_android:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :audioplayers_android:generateDebugResources UP-TO-DATE
+> Task :audioplayers_android:packageDebugResources UP-TO-DATE
+> Task :audioplayers_android:parseDebugLocalResources UP-TO-DATE
+> Task :audioplayers_android:generateDebugRFile UP-TO-DATE
+> Task :app:parseDebugLocalResources
+> Task :audioplayers_android:javaPreCompileDebug UP-TO-DATE
+> Task :camera_android_camerax:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :camera_android_camerax:generateDebugResources UP-TO-DATE
+> Task :app:generateDebugRFile
+> Task :camera_android_camerax:packageDebugResources UP-TO-DATE
+> Task :camera_android_camerax:parseDebugLocalResources UP-TO-DATE
+> Task :camera_android_camerax:generateDebugRFile UP-TO-DATE
+> Task :camera_android_camerax:javaPreCompileDebug UP-TO-DATE
+> Task :connectivity_plus:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :connectivity_plus:generateDebugResources UP-TO-DATE
+> Task :connectivity_plus:packageDebugResources UP-TO-DATE
+> Task :connectivity_plus:parseDebugLocalResources UP-TO-DATE
+> Task :connectivity_plus:generateDebugRFile UP-TO-DATE
+> Task :connectivity_plus:compileDebugKotlin NO-SOURCE
+> Task :connectivity_plus:javaPreCompileDebug UP-TO-DATE
+> Task :connectivity_plus:compileDebugJavaWithJavac
+> Task :device_info_plus:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :device_info_plus:generateDebugResources UP-TO-DATE
+> Task :connectivity_plus:bundleLibCompileToJarDebug
+> Task :device_info_plus:packageDebugResources UP-TO-DATE
+> Task :device_info_plus:parseDebugLocalResources UP-TO-DATE
+> Task :device_info_plus:generateDebugRFile UP-TO-DATE
+> Task :device_info_plus:javaPreCompileDebug UP-TO-DATE
+> Task :firebase_core:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :firebase_core:generateDebugBuildConfig UP-TO-DATE
+> Task :firebase_core:generateDebugResources UP-TO-DATE
+> Task :firebase_core:packageDebugResources UP-TO-DATE
+> Task :firebase_core:parseDebugLocalResources UP-TO-DATE
+> Task :firebase_core:generateDebugRFile UP-TO-DATE
+> Task :firebase_core:javaPreCompileDebug UP-TO-DATE
+> Task :firebase_messaging:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :firebase_messaging:generateDebugBuildConfig UP-TO-DATE
+> Task :firebase_messaging:generateDebugResources UP-TO-DATE
+> Task :firebase_messaging:packageDebugResources UP-TO-DATE
+> Task :firebase_messaging:parseDebugLocalResources UP-TO-DATE
+> Task :firebase_messaging:generateDebugRFile UP-TO-DATE
+> Task :firebase_messaging:javaPreCompileDebug UP-TO-DATE
+> Task :flutter_local_notifications:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :flutter_local_notifications:generateDebugResources UP-TO-DATE
+> Task :flutter_local_notifications:packageDebugResources UP-TO-DATE
+> Task :flutter_local_notifications:parseDebugLocalResources UP-TO-DATE
+> Task :flutter_local_notifications:generateDebugRFile UP-TO-DATE
+> Task :flutter_local_notifications:compileDebugKotlin NO-SOURCE
+> Task :flutter_local_notifications:javaPreCompileDebug UP-TO-DATE
+> Task :device_info_plus:compileDebugKotlin
+> Task :flutter_local_notifications:compileDebugJavaWithJavac
+> Task :device_info_plus:compileDebugJavaWithJavac NO-SOURCE
+> Task :device_info_plus:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :flutter_plugin_android_lifecycle:generateDebugResources UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:packageDebugResources UP-TO-DATE
+> Task :flutter_local_notifications:bundleLibCompileToJarDebug
+> Task :flutter_plugin_android_lifecycle:parseDebugLocalResources UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:generateDebugRFile UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:compileDebugKotlin NO-SOURCE
+> Task :flutter_plugin_android_lifecycle:javaPreCompileDebug UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:compileDebugJavaWithJavac
+> Task :flutter_plugin_android_lifecycle:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :flutter_secure_storage:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :flutter_secure_storage:generateDebugBuildConfig UP-TO-DATE
+> Task :flutter_secure_storage:generateDebugResources UP-TO-DATE
+> Task :flutter_secure_storage:packageDebugResources UP-TO-DATE
+> Task :flutter_secure_storage:parseDebugLocalResources UP-TO-DATE
+> Task :flutter_secure_storage:generateDebugRFile UP-TO-DATE
+> Task :flutter_secure_storage:compileDebugKotlin NO-SOURCE
+> Task :flutter_secure_storage:javaPreCompileDebug UP-TO-DATE
+
+> Task :firebase_core:compileDebugKotlin
+Problem found: Kotlin compiler: USELESS_ELVIS (id: kotlin:compiler:warning:USELESS_ELVIS)
+  Kotlin compiler warning
+    Elvis operator (?:) always returns the left operand of non-nullable type 'String'.
+    Location: ~/.pub-cache/hosted/pub.dev/firebase_core-5.2.0/android/src/main/kotlin/io/flutter/plugins/firebase/core/FlutterFirebaseCorePlugin.kt line 40
+Problem found: Kotlin compiler: DEPRECATION (id: kotlin:compiler:warning:DEPRECATION)
+  Kotlin compiler warning
+    'fun setDataCollectionDefaultEnabled(p0: Boolean): Unit' is deprecated. Deprecated in Java.
+    Location: ~/.pub-cache/hosted/pub.dev/firebase_core-5.2.0/android/src/main/kotlin/io/flutter/plugins/firebase/core/FlutterFirebaseCorePlugin.kt line 207
+
+> Task :audioplayers_android:compileDebugKotlin
+Problem found: Kotlin compiler: DEPRECATION (id: kotlin:compiler:warning:DEPRECATION)
+  Kotlin compiler warning
+    'var isSpeakerphoneOn: Boolean' is deprecated. Deprecated in Java.
+    Location: ~/.pub-cache/hosted/pub.dev/audioplayers_android-5.3.0/android/src/main/kotlin/xyz/luan/audioplayers/AudioplayersPlugin.kt line 72
+Problem found: Kotlin compiler: DEPRECATION (id: kotlin:compiler:warning:DEPRECATION)
+  Kotlin compiler warning
+    'var isSpeakerphoneOn: Boolean' is deprecated. Deprecated in Java.
+    Location: ~/.pub-cache/hosted/pub.dev/audioplayers_android-5.3.0/android/src/main/kotlin/xyz/luan/audioplayers/player/WrappedPlayer.kt line 172
+
+> Task :flutter_secure_storage:compileDebugJavaWithJavac
+> Task :audioplayers_android:compileDebugJavaWithJavac NO-SOURCE
+> Task :audioplayers_android:bundleLibCompileToJarDebug UP-TO-DATE
+
+> Task :android_file_picker:compileDebugKotlin
+Problem found: Kotlin compiler: USELESS_ELVIS (id: kotlin:compiler:warning:USELESS_ELVIS)
+  Kotlin compiler warning
+    Elvis operator (?:) always returns the left operand of non-nullable type 'Uri'.
+    Location: ~/.pub-cache/hosted/pub.dev/android_file_picker-2.2.2/android/src/main/kotlin/com/mr/flutter/plugin/filepicker/FilePickerDelegate.kt line 80
+Problem found: Kotlin compiler: UNNECESSARY_SAFE_CALL (id: kotlin:compiler:warning:UNNECESSARY_SAFE_CALL)
+  Kotlin compiler warning
+    Unnecessary safe call on a non-null receiver of type 'HashMap<*, *>'.
+    Location: ~/.pub-cache/hosted/pub.dev/android_file_picker-2.2.2/android/src/main/kotlin/com/mr/flutter/plugin/filepicker/FilePickerPlugin.kt line 161
+Problem found: Kotlin compiler: UNNECESSARY_SAFE_CALL (id: kotlin:compiler:warning:UNNECESSARY_SAFE_CALL)
+  Kotlin compiler warning
+    Unnecessary safe call on a non-null receiver of type 'HashMap<*, *>'.
+    Location: ~/.pub-cache/hosted/pub.dev/android_file_picker-2.2.2/android/src/main/kotlin/com/mr/flutter/plugin/filepicker/FilePickerPlugin.kt line 162
+Problem found: Kotlin compiler: UNNECESSARY_SAFE_CALL (id: kotlin:compiler:warning:UNNECESSARY_SAFE_CALL)
+  Kotlin compiler warning
+    Unnecessary safe call on a non-null receiver of type 'HashMap<*, *>'.
+    Location: ~/.pub-cache/hosted/pub.dev/android_file_picker-2.2.2/android/src/main/kotlin/com/mr/flutter/plugin/filepicker/FilePickerPlugin.kt line 163
+Problem found: Kotlin compiler: UNCHECKED_CAST (id: kotlin:compiler:warning:UNCHECKED_CAST)
+  Kotlin compiler warning
+    Unchecked cast of 'Any?' to 'ArrayList<String>?'.
+    Location: ~/.pub-cache/hosted/pub.dev/android_file_picker-2.2.2/android/src/main/kotlin/com/mr/flutter/plugin/filepicker/FilePickerPlugin.kt line 174
+Problem found: Kotlin compiler: DEPRECATION (id: kotlin:compiler:warning:DEPRECATION)
+  Kotlin compiler warning
+    'enum entry WEBP: Bitmap.CompressFormat' is deprecated. Deprecated in Java.
+    Location: ~/.pub-cache/hosted/pub.dev/android_file_picker-2.2.2/android/src/main/kotlin/com/mr/flutter/plugin/filepicker/FileUtils.kt line 623
+Problem found: Kotlin compiler: DEPRECATION (id: kotlin:compiler:warning:DEPRECATION)
+  Kotlin compiler warning
+    'enum entry WEBP: Bitmap.CompressFormat' is deprecated. Deprecated in Java.
+    Location: ~/.pub-cache/hosted/pub.dev/android_file_picker-2.2.2/android/src/main/kotlin/com/mr/flutter/plugin/filepicker/FileUtils.kt line 631
+
+> Task :firebase_core:compileDebugJavaWithJavac
+> Task :android_file_picker:compileDebugJavaWithJavac NO-SOURCE
+> Task :android_file_picker:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :geolocator_android:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :geolocator_android:generateDebugResources UP-TO-DATE
+> Task :firebase_core:bundleLibCompileToJarDebug
+> Task :geolocator_android:packageDebugResources UP-TO-DATE
+> Task :flutter_secure_storage:bundleLibCompileToJarDebug
+> Task :firebase_messaging:compileDebugKotlin NO-SOURCE
+
+> Task :firebase_messaging:compileDebugJavaWithJavac
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :geolocator_android:parseDebugLocalResources UP-TO-DATE
+> Task :geolocator_android:generateDebugRFile UP-TO-DATE
+> Task :firebase_messaging:bundleLibCompileToJarDebug
+> Task :geolocator_android:compileDebugKotlin NO-SOURCE
+> Task :geolocator_android:javaPreCompileDebug UP-TO-DATE
+
+> Task :geolocator_android:compileDebugJavaWithJavac
+Note: ~/.pub-cache/hosted/pub.dev/geolocator_android-5.2.1/android/src/main/java/com/baseflow/geolocator/location/LocationMapper.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :google_maps_flutter_android:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :google_maps_flutter_android:generateDebugResources UP-TO-DATE
+> Task :google_maps_flutter_android:packageDebugResources UP-TO-DATE
+> Task :geolocator_android:bundleLibCompileToJarDebug
+> Task :google_maps_flutter_android:parseDebugLocalResources UP-TO-DATE
+> Task :google_maps_flutter_android:generateDebugRFile UP-TO-DATE
+> Task :google_maps_flutter_android:javaPreCompileDebug UP-TO-DATE
+> Task :image_picker_android:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :image_picker_android:generateDebugResources UP-TO-DATE
+> Task :image_picker_android:packageDebugResources UP-TO-DATE
+> Task :image_picker_android:parseDebugLocalResources UP-TO-DATE
+> Task :image_picker_android:generateDebugRFile UP-TO-DATE
+> Task :image_picker_android:javaPreCompileDebug UP-TO-DATE
+> Task :in_app_purchase_android:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :in_app_purchase_android:generateDebugBuildConfig UP-TO-DATE
+> Task :in_app_purchase_android:generateDebugResources UP-TO-DATE
+> Task :in_app_purchase_android:packageDebugResources UP-TO-DATE
+> Task :in_app_purchase_android:parseDebugLocalResources UP-TO-DATE
+> Task :in_app_purchase_android:generateDebugRFile UP-TO-DATE
+> Task :in_app_purchase_android:javaPreCompileDebug UP-TO-DATE
+> Task :jni:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :jni:generateDebugResources UP-TO-DATE
+> Task :jni:packageDebugResources UP-TO-DATE
+> Task :jni:parseDebugLocalResources UP-TO-DATE
+> Task :jni:generateDebugRFile UP-TO-DATE
+> Task :jni:compileDebugKotlin NO-SOURCE
+> Task :jni:javaPreCompileDebug UP-TO-DATE
+> Task :image_picker_android:compileDebugKotlin
+> Task :jni:compileDebugJavaWithJavac
+> Task :image_picker_android:compileDebugJavaWithJavac
+> Task :jni_flutter:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :jni_flutter:generateDebugResources UP-TO-DATE
+> Task :jni:bundleLibCompileToJarDebug
+> Task :jni_flutter:packageDebugResources UP-TO-DATE
+> Task :image_picker_android:bundleLibCompileToJarDebug
+> Task :jni_flutter:parseDebugLocalResources UP-TO-DATE
+> Task :jni_flutter:generateDebugRFile UP-TO-DATE
+> Task :jni_flutter:compileDebugKotlin NO-SOURCE
+> Task :jni_flutter:javaPreCompileDebug UP-TO-DATE
+> Task :jni_flutter:compileDebugJavaWithJavac
+> Task :jni_flutter:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :local_auth_android:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :local_auth_android:generateDebugResources UP-TO-DATE
+> Task :local_auth_android:packageDebugResources UP-TO-DATE
+> Task :local_auth_android:parseDebugLocalResources UP-TO-DATE
+> Task :local_auth_android:generateDebugRFile UP-TO-DATE
+> Task :local_auth_android:javaPreCompileDebug UP-TO-DATE
+> Task :mobile_scanner:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :mobile_scanner:generateDebugResources UP-TO-DATE
+> Task :mobile_scanner:packageDebugResources UP-TO-DATE
+> Task :mobile_scanner:parseDebugLocalResources UP-TO-DATE
+> Task :mobile_scanner:generateDebugRFile UP-TO-DATE
+> Task :mobile_scanner:javaPreCompileDebug UP-TO-DATE
+> Task :package_info_plus:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :package_info_plus:generateDebugResources UP-TO-DATE
+> Task :package_info_plus:packageDebugResources UP-TO-DATE
+> Task :package_info_plus:parseDebugLocalResources UP-TO-DATE
+> Task :package_info_plus:generateDebugRFile UP-TO-DATE
+> Task :package_info_plus:javaPreCompileDebug UP-TO-DATE
+> Task :permission_handler_android:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :permission_handler_android:generateDebugResources UP-TO-DATE
+> Task :permission_handler_android:packageDebugResources UP-TO-DATE
+> Task :permission_handler_android:parseDebugLocalResources UP-TO-DATE
+> Task :permission_handler_android:generateDebugRFile UP-TO-DATE
+> Task :permission_handler_android:compileDebugKotlin NO-SOURCE
+> Task :permission_handler_android:javaPreCompileDebug UP-TO-DATE
+> Task :permission_handler_android:compileDebugJavaWithJavac
+> Task :share_plus:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :share_plus:generateDebugResources UP-TO-DATE
+> Task :permission_handler_android:bundleLibCompileToJarDebug
+> Task :share_plus:packageDebugResources UP-TO-DATE
+> Task :share_plus:parseDebugLocalResources UP-TO-DATE
+> Task :share_plus:generateDebugRFile UP-TO-DATE
+> Task :share_plus:javaPreCompileDebug UP-TO-DATE
+> Task :shared_preferences_android:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :shared_preferences_android:generateDebugResources UP-TO-DATE
+> Task :shared_preferences_android:packageDebugResources UP-TO-DATE
+> Task :shared_preferences_android:parseDebugLocalResources UP-TO-DATE
+> Task :shared_preferences_android:generateDebugRFile UP-TO-DATE
+> Task :shared_preferences_android:javaPreCompileDebug UP-TO-DATE
+> Task :sqflite_android:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :sqflite_android:generateDebugResources UP-TO-DATE
+> Task :sqflite_android:packageDebugResources UP-TO-DATE
+> Task :sqflite_android:parseDebugLocalResources UP-TO-DATE
+> Task :sqflite_android:generateDebugRFile UP-TO-DATE
+> Task :sqflite_android:compileDebugKotlin NO-SOURCE
+> Task :sqflite_android:javaPreCompileDebug UP-TO-DATE
+> Task :sqflite_android:compileDebugJavaWithJavac
+> Task :url_launcher_android:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :sqflite_android:bundleLibCompileToJarDebug
+> Task :url_launcher_android:generateDebugBuildConfig UP-TO-DATE
+> Task :url_launcher_android:generateDebugResources UP-TO-DATE
+> Task :url_launcher_android:packageDebugResources UP-TO-DATE
+> Task :url_launcher_android:parseDebugLocalResources UP-TO-DATE
+> Task :url_launcher_android:generateDebugRFile UP-TO-DATE
+> Task :url_launcher_android:javaPreCompileDebug UP-TO-DATE
+> Task :video_player_android:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :video_player_android:generateDebugResources UP-TO-DATE
+> Task :video_player_android:packageDebugResources UP-TO-DATE
+> Task :video_player_android:parseDebugLocalResources UP-TO-DATE
+> Task :video_player_android:generateDebugRFile UP-TO-DATE
+> Task :video_player_android:javaPreCompileDebug UP-TO-DATE
+> Task :wakelock_plus:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :wakelock_plus:generateDebugResources UP-TO-DATE
+> Task :wakelock_plus:packageDebugResources UP-TO-DATE
+> Task :wakelock_plus:parseDebugLocalResources UP-TO-DATE
+> Task :wakelock_plus:generateDebugRFile UP-TO-DATE
+> Task :wakelock_plus:javaPreCompileDebug UP-TO-DATE
+> Task :webview_flutter_android:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :webview_flutter_android:generateDebugResources UP-TO-DATE
+> Task :package_info_plus:compileDebugKotlin
+> Task :webview_flutter_android:packageDebugResources UP-TO-DATE
+> Task :package_info_plus:compileDebugJavaWithJavac NO-SOURCE
+> Task :package_info_plus:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :webview_flutter_android:parseDebugLocalResources UP-TO-DATE
+> Task :webview_flutter_android:generateDebugRFile UP-TO-DATE
+> Task :webview_flutter_android:javaPreCompileDebug UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :in_app_purchase_android:compileDebugKotlin
+> Task :local_auth_android:compileDebugKotlin
+> Task :share_plus:compileDebugKotlin
+> Task :wakelock_plus:compileDebugKotlin
+> Task :url_launcher_android:compileDebugKotlin
+
+> Task :app:compileFlutterBuildDebug
+Invocation of Task.project at execution time has been deprecated. This will fail with an error in Gradle 10. This API is incompatible with the configuration cache, which will become the only mode supported by Gradle in a future release. Consult the upgrading guide for further information: https://docs.gradle.org/9.5.0/userguide/upgrading_version_7.html#task_project
+
+> Task :camera_android_camerax:compileDebugKotlin
+> Task :mobile_scanner:compileDebugKotlin
+> Task :google_maps_flutter_android:compileDebugKotlin
+> Task :shared_preferences_android:compileDebugKotlin
+> Task :video_player_android:compileDebugKotlin
+> Task :webview_flutter_android:compileDebugKotlin
+> Task :camera_android_camerax:compileDebugJavaWithJavac
+> Task :camera_android_camerax:bundleLibCompileToJarDebug
+> Task :google_maps_flutter_android:compileDebugJavaWithJavac
+> Task :google_maps_flutter_android:bundleLibCompileToJarDebug
+> Task :in_app_purchase_android:compileDebugJavaWithJavac
+> Task :local_auth_android:compileDebugJavaWithJavac NO-SOURCE
+> Task :local_auth_android:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :mobile_scanner:compileDebugJavaWithJavac NO-SOURCE
+> Task :mobile_scanner:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :share_plus:compileDebugJavaWithJavac NO-SOURCE
+> Task :share_plus:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :shared_preferences_android:compileDebugJavaWithJavac NO-SOURCE
+> Task :shared_preferences_android:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :in_app_purchase_android:bundleLibCompileToJarDebug
+> Task :url_launcher_android:compileDebugJavaWithJavac
+> Task :url_launcher_android:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :video_player_android:compileDebugJavaWithJavac NO-SOURCE
+> Task :video_player_android:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :wakelock_plus:compileDebugJavaWithJavac NO-SOURCE
+> Task :wakelock_plus:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :webview_flutter_android:compileDebugJavaWithJavac
+> Task :android_file_picker:generateDebugAssets UP-TO-DATE
+> Task :android_file_picker:mergeDebugAssets UP-TO-DATE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :audioplayers_android:generateDebugAssets UP-TO-DATE
+> Task :audioplayers_android:mergeDebugAssets UP-TO-DATE
+> Task :camera_android_camerax:generateDebugAssets UP-TO-DATE
+> Task :camera_android_camerax:mergeDebugAssets UP-TO-DATE
+> Task :connectivity_plus:generateDebugAssets UP-TO-DATE
+> Task :connectivity_plus:mergeDebugAssets UP-TO-DATE
+> Task :device_info_plus:generateDebugAssets UP-TO-DATE
+> Task :device_info_plus:mergeDebugAssets UP-TO-DATE
+> Task :firebase_core:generateDebugAssets UP-TO-DATE
+> Task :firebase_core:mergeDebugAssets UP-TO-DATE
+> Task :firebase_messaging:generateDebugAssets UP-TO-DATE
+> Task :firebase_messaging:mergeDebugAssets UP-TO-DATE
+> Task :flutter_local_notifications:generateDebugAssets UP-TO-DATE
+> Task :flutter_local_notifications:mergeDebugAssets UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:generateDebugAssets UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:mergeDebugAssets UP-TO-DATE
+> Task :flutter_secure_storage:generateDebugAssets UP-TO-DATE
+> Task :webview_flutter_android:bundleLibCompileToJarDebug
+> Task :flutter_secure_storage:mergeDebugAssets UP-TO-DATE
+> Task :geolocator_android:generateDebugAssets UP-TO-DATE
+> Task :geolocator_android:mergeDebugAssets UP-TO-DATE
+> Task :google_maps_flutter_android:generateDebugAssets UP-TO-DATE
+> Task :google_maps_flutter_android:mergeDebugAssets UP-TO-DATE
+> Task :image_picker_android:generateDebugAssets UP-TO-DATE
+> Task :image_picker_android:mergeDebugAssets UP-TO-DATE
+> Task :in_app_purchase_android:generateDebugAssets UP-TO-DATE
+> Task :in_app_purchase_android:mergeDebugAssets UP-TO-DATE
+> Task :jni:generateDebugAssets UP-TO-DATE
+> Task :jni:mergeDebugAssets UP-TO-DATE
+> Task :jni_flutter:generateDebugAssets UP-TO-DATE
+> Task :jni_flutter:mergeDebugAssets UP-TO-DATE
+> Task :local_auth_android:generateDebugAssets UP-TO-DATE
+> Task :local_auth_android:mergeDebugAssets UP-TO-DATE
+> Task :mobile_scanner:generateDebugAssets UP-TO-DATE
+> Task :mobile_scanner:mergeDebugAssets UP-TO-DATE
+> Task :package_info_plus:generateDebugAssets UP-TO-DATE
+> Task :package_info_plus:mergeDebugAssets UP-TO-DATE
+> Task :permission_handler_android:generateDebugAssets UP-TO-DATE
+> Task :permission_handler_android:mergeDebugAssets UP-TO-DATE
+> Task :share_plus:generateDebugAssets UP-TO-DATE
+> Task :share_plus:mergeDebugAssets UP-TO-DATE
+> Task :shared_preferences_android:generateDebugAssets UP-TO-DATE
+> Task :shared_preferences_android:mergeDebugAssets UP-TO-DATE
+> Task :sqflite_android:generateDebugAssets UP-TO-DATE
+> Task :sqflite_android:mergeDebugAssets UP-TO-DATE
+> Task :url_launcher_android:generateDebugAssets UP-TO-DATE
+> Task :url_launcher_android:mergeDebugAssets UP-TO-DATE
+> Task :video_player_android:generateDebugAssets UP-TO-DATE
+> Task :video_player_android:mergeDebugAssets UP-TO-DATE
+> Task :wakelock_plus:generateDebugAssets UP-TO-DATE
+> Task :wakelock_plus:mergeDebugAssets UP-TO-DATE
+> Task :webview_flutter_android:generateDebugAssets UP-TO-DATE
+> Task :webview_flutter_android:mergeDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:copyFlutterAssetsDebug
+> Task :app:compileDebugKotlin
+> Task :app:generateDebugGlobalSynthetics
+> Task :app:compileDebugJavaWithJavac
+> Task :android_file_picker:processDebugJavaRes UP-TO-DATE
+> Task :app:processDebugJavaRes UP-TO-DATE
+> Task :audioplayers_android:processDebugJavaRes UP-TO-DATE
+> Task :camera_android_camerax:processDebugJavaRes UP-TO-DATE
+> Task :connectivity_plus:processDebugJavaRes NO-SOURCE
+> Task :device_info_plus:processDebugJavaRes UP-TO-DATE
+> Task :firebase_core:processDebugJavaRes UP-TO-DATE
+> Task :firebase_messaging:processDebugJavaRes NO-SOURCE
+> Task :flutter_local_notifications:processDebugJavaRes NO-SOURCE
+> Task :flutter_plugin_android_lifecycle:processDebugJavaRes NO-SOURCE
+> Task :flutter_secure_storage:processDebugJavaRes NO-SOURCE
+> Task :geolocator_android:processDebugJavaRes NO-SOURCE
+> Task :google_maps_flutter_android:processDebugJavaRes UP-TO-DATE
+> Task :image_picker_android:processDebugJavaRes UP-TO-DATE
+> Task :in_app_purchase_android:processDebugJavaRes UP-TO-DATE
+> Task :jni:processDebugJavaRes NO-SOURCE
+> Task :jni_flutter:processDebugJavaRes NO-SOURCE
+> Task :local_auth_android:processDebugJavaRes UP-TO-DATE
+> Task :mobile_scanner:processDebugJavaRes UP-TO-DATE
+> Task :package_info_plus:processDebugJavaRes UP-TO-DATE
+> Task :permission_handler_android:processDebugJavaRes NO-SOURCE
+> Task :share_plus:processDebugJavaRes UP-TO-DATE
+> Task :shared_preferences_android:processDebugJavaRes UP-TO-DATE
+> Task :sqflite_android:processDebugJavaRes NO-SOURCE
+> Task :url_launcher_android:processDebugJavaRes UP-TO-DATE
+> Task :video_player_android:processDebugJavaRes UP-TO-DATE
+> Task :wakelock_plus:processDebugJavaRes UP-TO-DATE
+> Task :webview_flutter_android:processDebugJavaRes UP-TO-DATE
+> Task :app:mergeDebugJavaResource UP-TO-DATE
+> Task :app:checkDebugDuplicateClasses UP-TO-DATE
+> Task :app:desugarDebugFileDependencies
+> Task :app:compressDebugAssets
+
+> Task :app:mergeExtDexDebug
+WARNING: ~/.gradle/caches/9.5.0/transforms/c5512939d35373d939be29d7c3e2ec9a/transformed/play-services-location-21.2.0-runtime.jar: D8: The companion object Companion could not be found in class com.google.android.gms.internal.location.zze
+
+> Task :app:l8DexDesugarLibDebug
+> Task :android_file_picker:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :audioplayers_android:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :device_info_plus:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :connectivity_plus:bundleLibRuntimeToDirDebug
+> Task :firebase_core:bundleLibRuntimeToDirDebug
+> Task :camera_android_camerax:bundleLibRuntimeToDirDebug
+> Task :firebase_messaging:bundleLibRuntimeToDirDebug
+> Task :flutter_local_notifications:bundleLibRuntimeToDirDebug
+> Task :google_maps_flutter_android:bundleLibRuntimeToDirDebug
+> Task :local_auth_android:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :image_picker_android:bundleLibRuntimeToDirDebug
+> Task :jni_flutter:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :flutter_secure_storage:bundleLibRuntimeToDirDebug
+> Task :in_app_purchase_android:bundleLibRuntimeToDirDebug
+> Task :shared_preferences_android:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :jni:bundleLibRuntimeToDirDebug
+> Task :geolocator_android:bundleLibRuntimeToDirDebug
+> Task :mobile_scanner:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :wakelock_plus:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :package_info_plus:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :share_plus:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :permission_handler_android:bundleLibRuntimeToDirDebug
+> Task :url_launcher_android:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :sqflite_android:bundleLibRuntimeToDirDebug
+> Task :video_player_android:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :android_file_picker:mapDebugSourceSetPaths UP-TO-DATE
+> Task :android_file_picker:compileDebugLibraryResources UP-TO-DATE
+> Task :android_file_picker:writeDebugAarMetadata UP-TO-DATE
+> Task :audioplayers_android:writeDebugAarMetadata UP-TO-DATE
+> Task :camera_android_camerax:writeDebugAarMetadata UP-TO-DATE
+> Task :connectivity_plus:writeDebugAarMetadata UP-TO-DATE
+> Task :device_info_plus:writeDebugAarMetadata UP-TO-DATE
+> Task :firebase_core:writeDebugAarMetadata UP-TO-DATE
+> Task :firebase_messaging:writeDebugAarMetadata UP-TO-DATE
+> Task :flutter_local_notifications:writeDebugAarMetadata UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:writeDebugAarMetadata UP-TO-DATE
+> Task :flutter_secure_storage:writeDebugAarMetadata UP-TO-DATE
+> Task :geolocator_android:writeDebugAarMetadata UP-TO-DATE
+> Task :google_maps_flutter_android:writeDebugAarMetadata UP-TO-DATE
+> Task :image_picker_android:writeDebugAarMetadata UP-TO-DATE
+> Task :in_app_purchase_android:writeDebugAarMetadata UP-TO-DATE
+> Task :webview_flutter_android:bundleLibRuntimeToDirDebug
+> Task :jni:writeDebugAarMetadata UP-TO-DATE
+> Task :jni_flutter:writeDebugAarMetadata UP-TO-DATE
+> Task :local_auth_android:writeDebugAarMetadata UP-TO-DATE
+> Task :mobile_scanner:writeDebugAarMetadata UP-TO-DATE
+> Task :package_info_plus:writeDebugAarMetadata UP-TO-DATE
+> Task :permission_handler_android:writeDebugAarMetadata UP-TO-DATE
+> Task :share_plus:writeDebugAarMetadata UP-TO-DATE
+> Task :shared_preferences_android:writeDebugAarMetadata UP-TO-DATE
+> Task :sqflite_android:writeDebugAarMetadata UP-TO-DATE
+> Task :url_launcher_android:writeDebugAarMetadata UP-TO-DATE
+> Task :video_player_android:writeDebugAarMetadata UP-TO-DATE
+> Task :wakelock_plus:writeDebugAarMetadata UP-TO-DATE
+> Task :webview_flutter_android:writeDebugAarMetadata UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+> Task :app:checkDebugAarMetadata
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests
+> Task :android_file_picker:extractDeepLinksDebug
+> Task :android_file_picker:processDebugManifest UP-TO-DATE
+> Task :app:extractDeepLinksDebug
+> Task :audioplayers_android:extractDeepLinksDebug
+> Task :camera_android_camerax:extractDeepLinksDebug
+> Task :connectivity_plus:extractDeepLinksDebug
+
+> Task :camera_android_camerax:processDebugManifest
+package="io.flutter.plugins.camerax" found in source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/camera_android_camerax-0.7.6+3/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="io.flutter.plugins.camerax" from the source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/camera_android_camerax-0.7.6+3/android/src/main/AndroidManifest.xml.
+
+> Task :audioplayers_android:processDebugManifest
+package="xyz.luan.audioplayers" found in source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/audioplayers_android-5.3.0/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="xyz.luan.audioplayers" from the source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/audioplayers_android-5.3.0/android/src/main/AndroidManifest.xml.
+
+> Task :device_info_plus:extractDeepLinksDebug
+
+> Task :connectivity_plus:processDebugManifest
+package="dev.fluttercommunity.plus.connectivity" found in source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/connectivity_plus-7.3.2/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="dev.fluttercommunity.plus.connectivity" from the source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/connectivity_plus-7.3.2/android/src/main/AndroidManifest.xml.
+
+> Task :device_info_plus:processDebugManifest
+package="dev.fluttercommunity.plus.device_info" found in source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/device_info_plus-13.3.0/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="dev.fluttercommunity.plus.device_info" from the source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/device_info_plus-13.3.0/android/src/main/AndroidManifest.xml.
+
+> Task :firebase_core:extractDeepLinksDebug
+
+> Task :firebase_core:processDebugManifest
+package="io.flutter.plugins.firebase.core" found in source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/firebase_core-5.2.0/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="io.flutter.plugins.firebase.core" from the source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/firebase_core-5.2.0/android/src/main/AndroidManifest.xml.
+
+> Task :firebase_messaging:extractDeepLinksDebug
+> Task :flutter_local_notifications:extractDeepLinksDebug
+
+> Task :firebase_messaging:processDebugManifest
+package="io.flutter.plugins.firebase.messaging" found in source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/firebase_messaging-17.1.0/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="io.flutter.plugins.firebase.messaging" from the source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/firebase_messaging-17.1.0/android/src/main/AndroidManifest.xml.
+
+> Task :flutter_plugin_android_lifecycle:extractDeepLinksDebug
+
+> Task :flutter_local_notifications:processDebugManifest
+package="com.dexterous.flutterlocalnotifications" found in source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/flutter_local_notifications-23.0.4/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.dexterous.flutterlocalnotifications" from the source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/flutter_local_notifications-23.0.4/android/src/main/AndroidManifest.xml.
+
+> Task :flutter_secure_storage:extractDeepLinksDebug
+
+> Task :flutter_plugin_android_lifecycle:processDebugManifest
+package="io.flutter.plugins.flutter_plugin_android_lifecycle" found in source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/flutter_plugin_android_lifecycle-2.0.35/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="io.flutter.plugins.flutter_plugin_android_lifecycle" from the source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/flutter_plugin_android_lifecycle-2.0.35/android/src/main/AndroidManifest.xml.
+
+> Task :geolocator_android:extractDeepLinksDebug
+> Task :flutter_secure_storage:processDebugManifest
+> Task :google_maps_flutter_android:extractDeepLinksDebug
+
+> Task :geolocator_android:processDebugManifest
+package="com.baseflow.geolocator" found in source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/geolocator_android-5.2.1/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.baseflow.geolocator" from the source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/geolocator_android-5.2.1/android/src/main/AndroidManifest.xml.
+
+> Task :google_maps_flutter_android:processDebugManifest
+package="io.flutter.plugins.googlemaps" found in source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/google_maps_flutter_android-2.21.0/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="io.flutter.plugins.googlemaps" from the source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/google_maps_flutter_android-2.21.0/android/src/main/AndroidManifest.xml.
+
+> Task :image_picker_android:extractDeepLinksDebug
+> Task :in_app_purchase_android:extractDeepLinksDebug
+
+> Task :image_picker_android:processDebugManifest
+package="io.flutter.plugins.imagepicker" found in source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/image_picker_android-0.8.13+25/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="io.flutter.plugins.imagepicker" from the source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/image_picker_android-0.8.13+25/android/src/main/AndroidManifest.xml.
+
+> Task :jni:extractDeepLinksDebug
+
+> Task :in_app_purchase_android:processDebugManifest
+package="io.flutter.plugins.inapppurchase" found in source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/in_app_purchase_android-0.5.5/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="io.flutter.plugins.inapppurchase" from the source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/in_app_purchase_android-0.5.5/android/src/main/AndroidManifest.xml.
+
+> Task :jni_flutter:extractDeepLinksDebug
+
+> Task :jni:processDebugManifest
+package="com.github.dart_lang.jni" found in source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/jni-1.2.1/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.github.dart_lang.jni" from the source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/jni-1.2.1/android/src/main/AndroidManifest.xml.
+
+> Task :local_auth_android:extractDeepLinksDebug
+
+> Task :jni_flutter:processDebugManifest
+package="com.github.dart_lang.jni_flutter" found in source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/jni_flutter-1.1.0/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.github.dart_lang.jni_flutter" from the source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/jni_flutter-1.1.0/android/src/main/AndroidManifest.xml.
+
+> Task :mobile_scanner:extractDeepLinksDebug
+
+> Task :local_auth_android:processDebugManifest
+package="io.flutter.plugins.localauth" found in source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/local_auth_android-2.3.1/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="io.flutter.plugins.localauth" from the source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/local_auth_android-2.3.1/android/src/main/AndroidManifest.xml.
+
+> Task :mobile_scanner:processDebugManifest
+> Task :package_info_plus:extractDeepLinksDebug
+> Task :permission_handler_android:extractDeepLinksDebug
+
+> Task :package_info_plus:processDebugManifest
+package="dev.fluttercommunity.plus.packageinfo" found in source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/package_info_plus-10.2.2/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="dev.fluttercommunity.plus.packageinfo" from the source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/package_info_plus-10.2.2/android/src/main/AndroidManifest.xml.
+
+> Task :share_plus:extractDeepLinksDebug
+
+> Task :permission_handler_android:processDebugManifest
+package="com.baseflow.permissionhandler" found in source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/permission_handler_android-14.1.1/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.baseflow.permissionhandler" from the source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/permission_handler_android-14.1.1/android/src/main/AndroidManifest.xml.
+
+> Task :shared_preferences_android:extractDeepLinksDebug
+
+> Task :share_plus:processDebugManifest
+package="dev.fluttercommunity.plus.share" found in source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/share_plus-13.3.1/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="dev.fluttercommunity.plus.share" from the source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/share_plus-13.3.1/android/src/main/AndroidManifest.xml.
+
+> Task :sqflite_android:extractDeepLinksDebug
+
+> Task :shared_preferences_android:processDebugManifest
+package="io.flutter.plugins.sharedpreferences" found in source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/shared_preferences_android-2.5.5/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="io.flutter.plugins.sharedpreferences" from the source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/shared_preferences_android-2.5.5/android/src/main/AndroidManifest.xml.
+
+> Task :url_launcher_android:extractDeepLinksDebug
+> Task :sqflite_android:processDebugManifest
+> Task :video_player_android:extractDeepLinksDebug
+
+> Task :url_launcher_android:processDebugManifest
+package="io.flutter.plugins.urllauncher" found in source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/url_launcher_android-6.3.35/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="io.flutter.plugins.urllauncher" from the source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/url_launcher_android-6.3.35/android/src/main/AndroidManifest.xml.
+
+> Task :wakelock_plus:extractDeepLinksDebug
+
+> Task :video_player_android:processDebugManifest
+package="io.flutter.plugins.videoplayer" found in source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/video_player_android-2.13.0/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="io.flutter.plugins.videoplayer" from the source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/video_player_android-2.13.0/android/src/main/AndroidManifest.xml.
+
+> Task :webview_flutter_android:extractDeepLinksDebug
+
+> Task :wakelock_plus:processDebugManifest
+package="dev.fluttercommunity.plus.wakelock" found in source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/wakelock_plus-1.8.2/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="dev.fluttercommunity.plus.wakelock" from the source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/wakelock_plus-1.8.2/android/src/main/AndroidManifest.xml.
+
+> Task :audioplayers_android:mapDebugSourceSetPaths
+
+> Task :webview_flutter_android:processDebugManifest
+package="io.flutter.plugins.webviewflutter" found in source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/webview_flutter_android-4.14.1/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="io.flutter.plugins.webviewflutter" from the source AndroidManifest.xml: ~/.pub-cache/hosted/pub.dev/webview_flutter_android-4.14.1/android/src/main/AndroidManifest.xml.
+
+> Task :audioplayers_android:compileDebugLibraryResources
+> Task :app:processDebugMainManifest
+> Task :app:outputDebugAppLinkSettings
+> Task :app:processDebugManifest
+> Task :camera_android_camerax:mapDebugSourceSetPaths
+> Task :camera_android_camerax:compileDebugLibraryResources
+> Task :connectivity_plus:mapDebugSourceSetPaths
+> Task :connectivity_plus:compileDebugLibraryResources
+> Task :device_info_plus:mapDebugSourceSetPaths
+> Task :device_info_plus:compileDebugLibraryResources
+> Task :firebase_core:mapDebugSourceSetPaths
+> Task :firebase_core:compileDebugLibraryResources
+> Task :firebase_messaging:mapDebugSourceSetPaths
+> Task :firebase_messaging:compileDebugLibraryResources
+> Task :flutter_local_notifications:mapDebugSourceSetPaths
+> Task :flutter_local_notifications:compileDebugLibraryResources
+> Task :flutter_plugin_android_lifecycle:mapDebugSourceSetPaths
+> Task :flutter_plugin_android_lifecycle:compileDebugLibraryResources
+> Task :flutter_secure_storage:mapDebugSourceSetPaths
+> Task :flutter_secure_storage:compileDebugLibraryResources
+> Task :geolocator_android:mapDebugSourceSetPaths
+> Task :geolocator_android:compileDebugLibraryResources
+> Task :google_maps_flutter_android:mapDebugSourceSetPaths
+> Task :google_maps_flutter_android:compileDebugLibraryResources
+> Task :image_picker_android:mapDebugSourceSetPaths
+> Task :app:mergeLibDexDebug
+> Task :image_picker_android:compileDebugLibraryResources
+> Task :in_app_purchase_android:mapDebugSourceSetPaths
+> Task :in_app_purchase_android:compileDebugLibraryResources
+> Task :jni:mapDebugSourceSetPaths
+> Task :jni:compileDebugLibraryResources
+> Task :jni_flutter:mapDebugSourceSetPaths
+> Task :jni_flutter:compileDebugLibraryResources
+> Task :local_auth_android:mapDebugSourceSetPaths
+> Task :local_auth_android:compileDebugLibraryResources
+> Task :mobile_scanner:mapDebugSourceSetPaths
+> Task :mobile_scanner:compileDebugLibraryResources
+> Task :package_info_plus:mapDebugSourceSetPaths
+> Task :package_info_plus:compileDebugLibraryResources
+> Task :permission_handler_android:mapDebugSourceSetPaths
+> Task :permission_handler_android:compileDebugLibraryResources
+> Task :share_plus:mapDebugSourceSetPaths
+> Task :share_plus:compileDebugLibraryResources
+> Task :shared_preferences_android:mapDebugSourceSetPaths
+> Task :shared_preferences_android:compileDebugLibraryResources
+> Task :sqflite_android:mapDebugSourceSetPaths
+> Task :sqflite_android:compileDebugLibraryResources
+> Task :url_launcher_android:mapDebugSourceSetPaths
+> Task :url_launcher_android:compileDebugLibraryResources
+> Task :video_player_android:mapDebugSourceSetPaths
+> Task :video_player_android:compileDebugLibraryResources
+> Task :wakelock_plus:mapDebugSourceSetPaths
+> Task :wakelock_plus:compileDebugLibraryResources
+> Task :webview_flutter_android:mapDebugSourceSetPaths
+> Task :webview_flutter_android:compileDebugLibraryResources
+> Task :android_file_picker:mergeDebugJniLibFolders UP-TO-DATE
+> Task :android_file_picker:mergeDebugNativeLibs NO-SOURCE
+> Task :android_file_picker:copyDebugJniLibsProjectOnly
+> Task :app:configureCMakeDebug[arm64-v8a]
+> Task :app:buildCMakeDebug[arm64-v8a]
+> Task :app:configureCMakeDebug[armeabi-v7a]
+> Task :app:buildCMakeDebug[armeabi-v7a]
+> Task :app:configureCMakeDebug[x86_64]
+> Task :app:buildCMakeDebug[x86_64]
+> Task :app:copyJniLibsflutterBuildDebug
+> Task :app:mergeDebugJniLibFolders
+> Task :audioplayers_android:mergeDebugJniLibFolders
+> Task :audioplayers_android:mergeDebugNativeLibs NO-SOURCE
+> Task :audioplayers_android:copyDebugJniLibsProjectOnly
+> Task :camera_android_camerax:mergeDebugJniLibFolders
+> Task :camera_android_camerax:mergeDebugNativeLibs NO-SOURCE
+> Task :camera_android_camerax:copyDebugJniLibsProjectOnly
+> Task :connectivity_plus:mergeDebugJniLibFolders
+> Task :connectivity_plus:mergeDebugNativeLibs NO-SOURCE
+> Task :connectivity_plus:copyDebugJniLibsProjectOnly
+> Task :device_info_plus:mergeDebugJniLibFolders
+> Task :device_info_plus:mergeDebugNativeLibs NO-SOURCE
+> Task :device_info_plus:copyDebugJniLibsProjectOnly
+> Task :firebase_core:mergeDebugJniLibFolders
+> Task :firebase_core:mergeDebugNativeLibs NO-SOURCE
+> Task :firebase_core:copyDebugJniLibsProjectOnly
+> Task :firebase_messaging:mergeDebugJniLibFolders
+> Task :firebase_messaging:mergeDebugNativeLibs NO-SOURCE
+> Task :firebase_messaging:copyDebugJniLibsProjectOnly
+> Task :flutter_local_notifications:mergeDebugJniLibFolders
+> Task :flutter_local_notifications:mergeDebugNativeLibs NO-SOURCE
+> Task :flutter_local_notifications:copyDebugJniLibsProjectOnly
+> Task :flutter_plugin_android_lifecycle:mergeDebugJniLibFolders
+> Task :flutter_plugin_android_lifecycle:mergeDebugNativeLibs NO-SOURCE
+> Task :flutter_plugin_android_lifecycle:copyDebugJniLibsProjectOnly
+> Task :flutter_secure_storage:mergeDebugJniLibFolders
+> Task :flutter_secure_storage:mergeDebugNativeLibs NO-SOURCE
+> Task :flutter_secure_storage:copyDebugJniLibsProjectOnly
+> Task :geolocator_android:mergeDebugJniLibFolders
+> Task :app:processDebugManifestForPackage
+> Task :geolocator_android:mergeDebugNativeLibs NO-SOURCE
+> Task :geolocator_android:copyDebugJniLibsProjectOnly
+> Task :google_maps_flutter_android:mergeDebugJniLibFolders
+> Task :google_maps_flutter_android:mergeDebugNativeLibs NO-SOURCE
+> Task :google_maps_flutter_android:copyDebugJniLibsProjectOnly
+> Task :image_picker_android:mergeDebugJniLibFolders
+> Task :image_picker_android:mergeDebugNativeLibs NO-SOURCE
+> Task :image_picker_android:copyDebugJniLibsProjectOnly
+> Task :in_app_purchase_android:mergeDebugJniLibFolders
+> Task :in_app_purchase_android:mergeDebugNativeLibs NO-SOURCE
+> Task :jni:preProfileBuild UP-TO-DATE
+> Task :in_app_purchase_android:copyDebugJniLibsProjectOnly
+> Task :jni:configureCMakeDebug[arm64-v8a]
+> Task :app:processDebugResources
+> Task :jni:buildCMakeDebug[arm64-v8a]
+> Task :app:dexBuilderDebug
+> Task :app:mergeProjectDexDebug
+> Task :jni:configureCMakeDebug[armeabi-v7a]
+> Task :jni:buildCMakeDebug[armeabi-v7a]
+> Task :jni:configureCMakeDebug[x86]
+> Task :jni:buildCMakeDebug[x86]
+> Task :jni:configureCMakeDebug[x86_64]
+> Task :jni:buildCMakeDebug[x86_64]
+> Task :jni:mergeDebugJniLibFolders
+> Task :jni_flutter:mergeDebugJniLibFolders
+> Task :jni_flutter:mergeDebugNativeLibs NO-SOURCE
+> Task :jni_flutter:copyDebugJniLibsProjectOnly
+> Task :jni:mergeDebugNativeLibs
+> Task :local_auth_android:mergeDebugJniLibFolders
+> Task :local_auth_android:mergeDebugNativeLibs NO-SOURCE
+> Task :local_auth_android:copyDebugJniLibsProjectOnly
+> Task :mobile_scanner:mergeDebugJniLibFolders
+> Task :mobile_scanner:mergeDebugNativeLibs NO-SOURCE
+> Task :jni:copyDebugJniLibsProjectOnly
+> Task :mobile_scanner:copyDebugJniLibsProjectOnly
+> Task :package_info_plus:mergeDebugJniLibFolders
+> Task :package_info_plus:mergeDebugNativeLibs NO-SOURCE
+> Task :package_info_plus:copyDebugJniLibsProjectOnly
+> Task :permission_handler_android:mergeDebugJniLibFolders
+> Task :permission_handler_android:mergeDebugNativeLibs NO-SOURCE
+> Task :permission_handler_android:copyDebugJniLibsProjectOnly
+> Task :share_plus:mergeDebugJniLibFolders
+> Task :share_plus:mergeDebugNativeLibs NO-SOURCE
+> Task :share_plus:copyDebugJniLibsProjectOnly
+> Task :shared_preferences_android:mergeDebugJniLibFolders
+> Task :shared_preferences_android:mergeDebugNativeLibs NO-SOURCE
+> Task :shared_preferences_android:copyDebugJniLibsProjectOnly
+> Task :sqflite_android:mergeDebugJniLibFolders
+> Task :sqflite_android:mergeDebugNativeLibs NO-SOURCE
+> Task :sqflite_android:copyDebugJniLibsProjectOnly
+> Task :url_launcher_android:mergeDebugJniLibFolders
+> Task :url_launcher_android:mergeDebugNativeLibs NO-SOURCE
+> Task :url_launcher_android:copyDebugJniLibsProjectOnly
+> Task :video_player_android:mergeDebugJniLibFolders
+> Task :video_player_android:mergeDebugNativeLibs NO-SOURCE
+> Task :video_player_android:copyDebugJniLibsProjectOnly
+> Task :wakelock_plus:mergeDebugJniLibFolders
+> Task :wakelock_plus:mergeDebugNativeLibs NO-SOURCE
+> Task :wakelock_plus:copyDebugJniLibsProjectOnly
+> Task :webview_flutter_android:mergeDebugJniLibFolders
+> Task :webview_flutter_android:mergeDebugNativeLibs NO-SOURCE
+> Task :webview_flutter_android:copyDebugJniLibsProjectOnly
+> Task :app:validateSigningDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:mergeDebugNativeLibs
+> Task :app:stripDebugDebugSymbols
+> Task :app:packageDebug
+> Task :app:copyFlutterApksDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+
+[Incubating] Problems report is available at: file://~/Documents/DebasmitaFlutterWork/r13lab/survey_app/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 1m 18s
+552 actionable tasks: 270 executed, 282 up-to-date

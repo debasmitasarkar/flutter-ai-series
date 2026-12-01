@@ -1,0 +1,59 @@
+> Task :gradle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle:compileKotlin UP-TO-DATE
+> Task :gradle:compileJava NO-SOURCE
+> Task :gradle:compileGroovy NO-SOURCE
+> Task :gradle:pluginDescriptors UP-TO-DATE
+> Task :gradle:processResources UP-TO-DATE
+> Task :gradle:classes UP-TO-DATE
+> Task :gradle:jar UP-TO-DATE
+
+> Configure project :r13_plugin
+Build file '~/Documents/DebasmitaFlutterWork/r13lab/C2/r13_plugin/android/build.gradle': line 1
+Properties should be assigned using the 'propName = value' syntax. Setting a property via the Gradle-generated 'propName value' or 'propName(value)' syntax in Groovy DSL has been deprecated. This is scheduled to be removed in Gradle 10. Use assignment ('group = <value>') instead. Consult the upgrading guide for further information: https://docs.gradle.org/9.5.0/userguide/upgrading_version_8.html#groovy_space_assignment_syntax
+	at build_er9vmnhrol8edvyod1hna03e5.run(~/Documents/DebasmitaFlutterWork/r13lab/C2/r13_plugin/android/build.gradle:1)
+	(Run with --stacktrace to get the full stack trace of this deprecation warning.)
+Build file '~/Documents/DebasmitaFlutterWork/r13lab/C2/r13_plugin/android/build.gradle': line 2
+Properties should be assigned using the 'propName = value' syntax. Setting a property via the Gradle-generated 'propName value' or 'propName(value)' syntax in Groovy DSL has been deprecated. This is scheduled to be removed in Gradle 10. Use assignment ('version = <value>') instead. Consult the upgrading guide for further information: https://docs.gradle.org/9.5.0/userguide/upgrading_version_8.html#groovy_space_assignment_syntax
+	at build_er9vmnhrol8edvyod1hna03e5.run(~/Documents/DebasmitaFlutterWork/r13lab/C2/r13_plugin/android/build.gradle:2)
+	(Run with --stacktrace to get the full stack trace of this deprecation warning.)
+
+[Incubating] Problems report is available at: file://~/Documents/DebasmitaFlutterWork/r13lab/C2/r13_plugin/example/android/build/reports/problems/problems-report.html
+
+FAILURE: Build completed with 2 failures.
+
+1: Task failed with an exception.
+-----------
+* Where:
+Build file '~/Documents/DebasmitaFlutterWork/r13lab/C2/r13_plugin/android/build.gradle' line: 24
+
+* What went wrong:
+A problem occurred evaluating project ':r13_plugin'.
+> Failed to apply plugin 'kotlin-android'.
+   > ⛔ Failed to apply plugin 'org.jetbrains.kotlin.android'
+     The 'org.jetbrains.kotlin.android' plugin is no longer required for Kotlin support since AGP 9.0.
+     Solution: Remove the 'org.jetbrains.kotlin.android' plugin from this project's build file: ../../android/build.gradle.
+     See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+      > java.lang.Throwable (no error message)
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+2: Task failed with an exception.
+-----------
+* What went wrong:
+A problem occurred configuring project ':r13_plugin'.
+> com.android.builder.errors.EvalIssueException: Android Gradle Plugin: project ':r13_plugin' does not specify `compileSdk` in build.gradle (~/Documents/DebasmitaFlutterWork/r13lab/C2/r13_plugin/android/build.gradle).
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+BUILD FAILED in 1s
+4 actionable tasks: 4 up-to-date

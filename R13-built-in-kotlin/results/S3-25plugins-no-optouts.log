@@ -1,0 +1,55 @@
+> Task :gradle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle:compileKotlin UP-TO-DATE
+> Task :gradle:compileJava NO-SOURCE
+> Task :gradle:compileGroovy NO-SOURCE
+> Task :gradle:pluginDescriptors UP-TO-DATE
+> Task :gradle:processResources UP-TO-DATE
+> Task :gradle:classes UP-TO-DATE
+> Task :gradle:jar UP-TO-DATE
+
+> Configure project :audioplayers_android
+Build file '~/.pub-cache/hosted/pub.dev/audioplayers_android-5.3.0/android/build.gradle': line 1
+Properties should be assigned using the 'propName = value' syntax. Setting a property via the Gradle-generated 'propName value' or 'propName(value)' syntax in Groovy DSL has been deprecated. This is scheduled to be removed in Gradle 10. Use assignment ('group = <value>') instead. Consult the upgrading guide for further information: https://docs.gradle.org/9.5.0/userguide/upgrading_version_8.html#groovy_space_assignment_syntax
+	at build_5zr2dv6ain63ntkzfu7awgosp.run(~/.pub-cache/hosted/pub.dev/audioplayers_android-5.3.0/android/build.gradle:1)
+	(Run with --stacktrace to get the full stack trace of this deprecation warning.)
+Build file '~/.pub-cache/hosted/pub.dev/audioplayers_android-5.3.0/android/build.gradle': line 2
+Properties should be assigned using the 'propName = value' syntax. Setting a property via the Gradle-generated 'propName value' or 'propName(value)' syntax in Groovy DSL has been deprecated. This is scheduled to be removed in Gradle 10. Use assignment ('version = <value>') instead. Consult the upgrading guide for further information: https://docs.gradle.org/9.5.0/userguide/upgrading_version_8.html#groovy_space_assignment_syntax
+	at build_5zr2dv6ain63ntkzfu7awgosp.run(~/.pub-cache/hosted/pub.dev/audioplayers_android-5.3.0/android/build.gradle:2)
+	(Run with --stacktrace to get the full stack trace of this deprecation warning.)
+
+[Incubating] Problems report is available at: file://~/Documents/DebasmitaFlutterWork/r13lab/survey_app/android/build/reports/problems/problems-report.html
+
+FAILURE: Build completed with 2 failures.
+
+1: Task failed with an exception.
+-----------
+* Where:
+Build file '~/.pub-cache/hosted/pub.dev/audioplayers_android-5.3.0/android/build.gradle' line: 28
+
+* What went wrong:
+A problem occurred evaluating project ':audioplayers_android'.
+> Failed to apply plugin 'de.mannodermaus.android-junit5'.
+   > class com.android.build.gradle.internal.dsl.LibraryExtensionImpl$AgpDecorated_Decorated cannot be cast to class com.android.build.gradle.BaseExtension (com.android.build.gradle.internal.dsl.LibraryExtensionImpl$AgpDecorated_Decorated and com.android.build.gradle.BaseExtension are in unnamed module of loader org.gradle.internal.classloader.VisitableURLClassLoader$InstrumentingVisitableURLClassLoader @10de61e4)
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+2: Task failed with an exception.
+-----------
+* What went wrong:
+A problem occurred configuring project ':audioplayers_android'.
+> com.android.builder.errors.EvalIssueException: Android Gradle Plugin: project ':audioplayers_android' does not specify `compileSdk` in build.gradle (~/.pub-cache/hosted/pub.dev/audioplayers_android-5.3.0/android/build.gradle).
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+BUILD FAILED in 889ms
+4 actionable tasks: 4 up-to-date

@@ -1,0 +1,15 @@
+A-template-default rc=0 secs=156
+A2-template-default-gradle rc=0 secs=31
+B-builtin-true rc=0 secs=25
+C1-oldplugin-builtin-false rc=1 secs=2
+S1-25plugins-default rc=0 secs=79
+S2-25plugins-builtin-true rc=0 secs=17
+S3-25plugins-no-optouts rc=1 secs=1
+B2-template-no-optouts rc=0 secs=5
+B3-template-no-optouts-clean rc=0 secs=14
+C2-groovy-old-false rc=0 secs=22
+C2-groovy-old-true rc=1 secs=1
+C2-groovy-old-none rc=1 secs=1
+C3-groovy-fixed-false rc=0 secs=19
+C3-groovy-fixed-true rc=0 secs=13
+C3-groovy-fixed-none rc=0 secs=12

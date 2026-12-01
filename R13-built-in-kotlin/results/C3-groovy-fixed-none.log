@@ -1,0 +1,144 @@
+> Task :gradle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle:compileKotlin UP-TO-DATE
+> Task :gradle:compileJava NO-SOURCE
+> Task :gradle:compileGroovy NO-SOURCE
+> Task :gradle:pluginDescriptors UP-TO-DATE
+> Task :gradle:processResources UP-TO-DATE
+> Task :gradle:classes UP-TO-DATE
+> Task :gradle:jar UP-TO-DATE
+
+> Configure project :r13_plugin
+Build file '~/Documents/DebasmitaFlutterWork/r13lab/C3/r13_plugin/android/build.gradle': line 1
+Properties should be assigned using the 'propName = value' syntax. Setting a property via the Gradle-generated 'propName value' or 'propName(value)' syntax in Groovy DSL has been deprecated. This is scheduled to be removed in Gradle 10. Use assignment ('group = <value>') instead. Consult the upgrading guide for further information: https://docs.gradle.org/9.5.0/userguide/upgrading_version_8.html#groovy_space_assignment_syntax
+	at build_5si032vr813q2mnbkqi1lddmv.run(~/Documents/DebasmitaFlutterWork/r13lab/C3/r13_plugin/android/build.gradle:1)
+	(Run with --stacktrace to get the full stack trace of this deprecation warning.)
+Build file '~/Documents/DebasmitaFlutterWork/r13lab/C3/r13_plugin/android/build.gradle': line 2
+Properties should be assigned using the 'propName = value' syntax. Setting a property via the Gradle-generated 'propName value' or 'propName(value)' syntax in Groovy DSL has been deprecated. This is scheduled to be removed in Gradle 10. Use assignment ('version = <value>') instead. Consult the upgrading guide for further information: https://docs.gradle.org/9.5.0/userguide/upgrading_version_8.html#groovy_space_assignment_syntax
+	at build_5si032vr813q2mnbkqi1lddmv.run(~/Documents/DebasmitaFlutterWork/r13lab/C3/r13_plugin/android/build.gradle:2)
+	(Run with --stacktrace to get the full stack trace of this deprecation warning.)
+Build file '~/Documents/DebasmitaFlutterWork/r13lab/C3/r13_plugin/android/build.gradle': line 26
+Properties should be assigned using the 'propName = value' syntax. Setting a property via the Gradle-generated 'propName value' or 'propName(value)' syntax in Groovy DSL has been deprecated. This is scheduled to be removed in Gradle 10. Use assignment ('namespace = <value>') instead. Consult the upgrading guide for further information: https://docs.gradle.org/9.5.0/userguide/upgrading_version_8.html#groovy_space_assignment_syntax
+	at build_5si032vr813q2mnbkqi1lddmv$_run_closure2.doCall$original(~/Documents/DebasmitaFlutterWork/r13lab/C3/r13_plugin/android/build.gradle:26)
+	(Run with --stacktrace to get the full stack trace of this deprecation warning.)
+	at build_5si032vr813q2mnbkqi1lddmv.run(~/Documents/DebasmitaFlutterWork/r13lab/C3/r13_plugin/android/build.gradle:25)
+	(Run with --stacktrace to get the full stack trace of this deprecation warning.)
+
+> Task :app:DebugMinSdkCheck
+> Task :app:validateCompileSdkVersion
+> Task :app:preBuild
+> Task :app:preDebugBuild
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :integration_test:preBuild UP-TO-DATE
+> Task :integration_test:preDebugBuild UP-TO-DATE
+> Task :integration_test:processDebugNavigationResources
+> Task :r13_plugin:preBuild UP-TO-DATE
+> Task :r13_plugin:preDebugBuild UP-TO-DATE
+> Task :r13_plugin:processDebugNavigationResources
+> Task :app:processDebugNavigationResources
+> Task :integration_test:generateDebugResources
+> Task :app:parseDebugLocalResources
+> Task :integration_test:packageDebugResources
+> Task :app:generateDebugRFile
+> Task :integration_test:javaPreCompileDebug
+> Task :r13_plugin:generateDebugResources
+> Task :integration_test:parseDebugLocalResources
+> Task :integration_test:generateDebugRFile
+> Task :r13_plugin:packageDebugResources
+> Task :integration_test:compileDebugKotlin NO-SOURCE
+> Task :integration_test:compileDebugJavaWithJavac
+> Task :integration_test:bundleLibCompileToJarDebug
+> Task :r13_plugin:javaPreCompileDebug
+> Task :app:javaPreCompileDebug
+> Task :r13_plugin:parseDebugLocalResources
+
+> Task :app:compileFlutterBuildDebug
+Invocation of Task.project at execution time has been deprecated. This will fail with an error in Gradle 10. This API is incompatible with the configuration cache, which will become the only mode supported by Gradle in a future release. Consult the upgrading guide for further information: https://docs.gradle.org/9.5.0/userguide/upgrading_version_7.html#task_project
+
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :integration_test:generateDebugAssets UP-TO-DATE
+> Task :r13_plugin:generateDebugRFile
+> Task :integration_test:mergeDebugAssets
+> Task :r13_plugin:generateDebugAssets UP-TO-DATE
+> Task :r13_plugin:mergeDebugAssets
+> Task :app:mergeDebugAssets
+> Task :r13_plugin:compileDebugKotlin
+> Task :app:copyFlutterAssetsDebug
+> Task :r13_plugin:compileDebugJavaWithJavac NO-SOURCE
+> Task :r13_plugin:bundleLibCompileToJarDebug
+> Task :app:generateDebugGlobalSynthetics
+> Task :integration_test:processDebugJavaRes NO-SOURCE
+> Task :r13_plugin:processDebugJavaRes
+> Task :app:desugarDebugFileDependencies
+> Task :integration_test:writeDebugAarMetadata
+> Task :r13_plugin:writeDebugAarMetadata
+> Task :integration_test:bundleLibRuntimeToDirDebug
+> Task :app:mapDebugSourceSetPaths
+> Task :r13_plugin:bundleLibRuntimeToDirDebug
+> Task :app:checkDebugDuplicateClasses
+> Task :app:compileDebugNavigationResources
+> Task :app:checkDebugAarMetadata
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :integration_test:extractDeepLinksDebug
+> Task :app:mergeLibDexDebug
+> Task :r13_plugin:extractDeepLinksDebug
+
+> Task :integration_test:processDebugManifest
+package="dev.flutter.integration_test" found in source AndroidManifest.xml: ~/fvm/versions/3.50.1/packages/integration_test/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="dev.flutter.integration_test" from the source AndroidManifest.xml: ~/fvm/versions/3.50.1/packages/integration_test/android/src/main/AndroidManifest.xml.
+
+> Task :integration_test:mapDebugSourceSetPaths
+
+> Task :r13_plugin:processDebugManifest
+package="dev.debo.r13_plugin" found in source AndroidManifest.xml: ~/Documents/DebasmitaFlutterWork/r13lab/C3/r13_plugin/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="dev.debo.r13_plugin" from the source AndroidManifest.xml: ~/Documents/DebasmitaFlutterWork/r13lab/C3/r13_plugin/android/src/main/AndroidManifest.xml.
+
+> Task :integration_test:compileDebugLibraryResources
+> Task :app:mergeDebugResources
+> Task :app:processDebugMainManifest
+> Task :app:outputDebugAppLinkSettings
+> Task :app:processDebugManifest
+> Task :r13_plugin:mapDebugSourceSetPaths
+> Task :r13_plugin:compileDebugLibraryResources
+> Task :app:compileDebugKotlin
+> Task :app:configureCMakeDebug[arm64-v8a]
+> Task :app:compileDebugJavaWithJavac
+> Task :app:processDebugJavaRes
+> Task :app:buildCMakeDebug[arm64-v8a]
+> Task :app:compressDebugAssets
+> Task :app:mergeDebugJavaResource
+> Task :app:configureCMakeDebug[armeabi-v7a]
+> Task :app:buildCMakeDebug[armeabi-v7a]
+> Task :app:mergeExtDexDebug
+> Task :app:configureCMakeDebug[x86_64]
+> Task :app:buildCMakeDebug[x86_64]
+> Task :app:copyJniLibsflutterBuildDebug
+> Task :app:mergeDebugJniLibFolders
+> Task :integration_test:mergeDebugJniLibFolders
+> Task :integration_test:mergeDebugNativeLibs NO-SOURCE
+> Task :integration_test:copyDebugJniLibsProjectOnly
+> Task :r13_plugin:mergeDebugJniLibFolders
+> Task :r13_plugin:mergeDebugNativeLibs NO-SOURCE
+> Task :r13_plugin:copyDebugJniLibsProjectOnly
+> Task :app:processDebugManifestForPackage
+> Task :app:validateSigningDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:processDebugResources
+> Task :app:dexBuilderDebug
+> Task :app:mergeProjectDexDebug
+> Task :app:mergeDebugNativeLibs
+> Task :app:stripDebugDebugSymbols
+> Task :app:packageDebug
+> Task :app:copyFlutterApksDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+
+[Incubating] Problems report is available at: file://~/Documents/DebasmitaFlutterWork/r13lab/C3/r13_plugin/example/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 12s
+89 actionable tasks: 85 executed, 4 up-to-date
