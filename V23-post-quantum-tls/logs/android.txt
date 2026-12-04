@@ -1,0 +1,6 @@
+Android, OnePlus 12 (Android 16), Flutter 3.50.1 release:
+V23|package:http (dart:io HttpClient)|kex=X25519MLKEM768 tls=TLSv1.3 http=http/1.1
+V23|cronet_http (Cronet)|kex=X25519MLKEM768 tls=TLSv1.3 http=http/2
+Same phone, dart:io only:
+Flutter 3.47.8: kex=X25519MLKEM768
+Flutter 3.38.10: kex=X25519

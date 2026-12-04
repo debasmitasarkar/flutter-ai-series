@@ -1,0 +1,4 @@
+Server side (openssl 3.6.4 s_client -groups X25519MLKEM768:X25519, from Berlin, 2026-12-04):
+PQ: api.openai.com, api.anthropic.com, generativelanguage.googleapis.com, firestore.googleapis.com, fcm.googleapis.com, supabase.com, aws.amazon.com, dynamodb.us-east-1.amazonaws.com, api.revenuecat.com
+Classical X25519: api.github.com, api.stripe.com
+Dart HttpServer.bindSecure (self-signed, localhost): Dart 3.14.0 -> X25519MLKEM768; Dart 3.10.9 -> X25519.

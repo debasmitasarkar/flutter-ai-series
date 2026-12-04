@@ -1,0 +1,2 @@
+Chrome 157, Flutter 3.50.1 web release:
+V23|package:http (browser fetch)|kex=X25519MLKEM768 tls=TLSv1.3 http=http/2

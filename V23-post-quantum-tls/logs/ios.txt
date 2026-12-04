@@ -1,0 +1,2 @@
+V23|package:http (dart:io HttpClient)|kex=X25519MLKEM768 tls=TLSv1.3 http=http/1.1
+V23|cupertino_http (URLSession)|kex=X25519MLKEM768 tls=TLSv1.3 http=http/2
