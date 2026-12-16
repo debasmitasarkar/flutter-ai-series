@@ -1,0 +1,23 @@
+agent,model,effort,pass_at_k,pass_all_k,avg_score,tokens,cost_usd
+codex 0.163.0,GPT-6.2 Astra,high,64.3,42.9,94.4,43256982,40.90
+claude-code 2.1.306,Claude Fable 5.2,high,64.3,35.7,95.1,98700511,122.77
+codex 0.163.0,GPT-6.2 Astra,max,57.1,42.9,94.8,66566940,69.46
+codex 0.165.0,GPT-6.1 Terra,max,57.1,35.7,94.0,250964201,21.89
+claude-code 2.1.322,Claude Fable 5.2,max,57.1,21.4,92.7,747240450,476.62
+claude-code 2.1.306,Claude Opus 5.5,medium,57.1,21.4,93.1,66600124,33.13
+claude-code 2.1.306,Claude Opus 5.5,max,50.0,42.9,94.1,465423707,204.91
+antigravity-cli 1.5.17,Gemini 4 Neon,high,50.0,42.9,88.4,50954827,29.03
+codex 0.163.0,GPT-6.2 Sol,high,50.0,42.9,92.0,44201349,10.80
+antigravity-cli 1.5.17,Gemini 4 Neon,xhigh,50.0,35.7,92.7,92682205,45.23
+codex 0.163.0,GPT-6.2 Sol,max,50.0,35.7,92.9,66253501,16.96
+antigravity-cli 1.5.10,Gemini 4 Hydrogen,xhigh,50.0,28.6,91.0,248457690,47.93
+claude-code 2.1.306,Claude Sonnet 5.5,max,50.0,21.4,92.6,684017773,140.30
+claude-code 2.1.306,Claude Sonnet 5.5,high,50.0,21.4,89.5,51252563,14.46
+antigravity-cli 1.5.10,Gemini 4 Hydrogen,high,42.9,28.6,88.1,132936193,23.61
+antigravity-cli 1.5.17,Gemini 4 Carbon,high,42.9,21.4,90.0,80494335,53.37
+antigravity-cli 1.4.4,Gemini 4 Carbon,medium,42.9,21.4,89.6,133443248,62.63
+antigravity-cli 1.5.3,Gemini 4 Argon,high,35.7,14.3,84.5,99518555,58.91
+codex 0.163.0,GPT-6 Luna,max,35.7,0.0,77.0,57669189,1.14
+antigravity-cli 1.5.3,Gemini 4 Argon,medium,28.6,7.1,83.8,80837829,46.42
+claude-code 2.1.306,Claude Haiku 5.5,medium,28.6,7.1,87.0,113614252,7.31
+codex 0.163.0,GPT-6 Luna,medium,21.4,0.0,76.7,22906826,0.45

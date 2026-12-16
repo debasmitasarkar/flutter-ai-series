@@ -1,0 +1,15 @@
+task,pass_rate,avg_score
+Manage State with Provider,96,98
+Build a Fitness App from Scratch,78,95
+"Add Unit, Widget, and Integration Tests",78,94
+Add Routing and Deep Links,75,97
+Fix Layout Overflows,66,86
+Add Localization,54,92
+Add Local Storage,47,90
+Add Web Support,14,86
+Fetch Data from a REST API,11,89
+Store Tokens Securely,1,89
+Adapt to Material and Cupertino,0,86
+Add a Genkit Endpoint on Cloud Run,0,85
+Add Firebase Authentication,0,84
+Upload Files to Firebase Storage,0,84
